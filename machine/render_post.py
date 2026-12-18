@@ -65,7 +65,7 @@ h1{font-size:100px;line-height:1.0;color:#fff;width:100%}
 .ill{position:absolute;left:76px;top:822px;width:928px;height:430px}
 .hz{position:absolute;left:0;right:0;top:1208px;height:3px;background:#333D32}
 .pill.pe{position:absolute;left:76px;top:771px;margin:0}
-.cv .ft{display:none}.cv .fl{color:#4F584E !important}.cv .fr{color:#CC0040 !important}
+.cv .cov{top:282px}.cv .ft{display:none}.cv .fl{color:#4F584E !important}.cv .fr{color:#CC0040 !important}
 .pill{margin-top:64px;background:#CC0040;color:#fff;font-weight:700;font-size:27px;letter-spacing:.05em;text-transform:uppercase;padding:15px 24px 14px;border-radius:8px;line-height:1}
 .sub1{position:absolute;left:76px;right:76px;font-family:"Inter Display";font-weight:700;font-size:46px;line-height:1.08;text-transform:uppercase;text-wrap:balance}
 .lead{position:absolute;left:76px;right:120px;font-size:30px;line-height:1.35;color:rgba(255,255,255,.8)}
@@ -162,9 +162,10 @@ def illu(spec):
 
 def slides(spec):
     p = dict(spec); cat = p["cat"]; S = []
-    kick = p.get("kicker") or f'Wissen  /  Nr. {p["n"]}'
+    kick = p.get("kicker")
+    kick_html = f'<div class="kick">{e(kick).replace("  ", "&nbsp;&nbsp;")}</div>' if kick else ""
     S.append(frame(True, cat, 1,
-        f'<div class="kick">{e(kick).replace("  ", "&nbsp;&nbsp;")}</div>'
+        kick_html +
         f'<div class="cov"><h1 data-fit="4,64">{e(p["cover"])}</h1></div>' + illu(p) +
         '<div class="pill pe">Zur Antwort wischen&nbsp;&nbsp;→</div>', cls="cv"))
     for k, (h, b) in enumerate(p["slides"]):

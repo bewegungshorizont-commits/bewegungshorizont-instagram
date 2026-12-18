@@ -7,7 +7,7 @@ Wöchentlicher Ablauf, der aus zwei Quellen Instagram-Karussells im Bewegungshor
 - Metricool-Marke: „Bewegungshorizont“, blogId `9040926`, Zeitzone `Europe/Berlin`, Netzwerke Instagram und Facebook.
 - Rhythmus: dienstags und freitags, 18:00 Uhr. Höchstens **2 neue Karussells pro Woche** (Free-Tarif: 20 veröffentlichte Beiträge im Monat, jedes Netzwerk zählt einzeln).
 - Die Serie 01–36 ist bis 07.05.2027 fest eingeplant. Diese Beiträge nie ändern, außer Ste verlangt es.
-- Neue Beiträge nummerieren ab 37 fortlaufend (`posts/37`, `machine/specs/37.json`). Kicker auf dem Cover: `Wissen  /  Nr. 37` (Standard, wenn `kicker` fehlt).
+- Neue Beiträge nummerieren ab 37 fortlaufend (`posts/37`, `machine/specs/37.json`). Die Nummer erscheint nicht auf den Slides; das Cover hat keine Zählzeile.
 - Bildlinks immer an einen Commit binden: `https://raw.githubusercontent.com/bewegungshorizont-commits/bewegungshorizont-instagram/<COMMIT-SHA>/posts/NN/1.png` … `7.png`. Metricool kopiert die Bilder beim Anlegen auf den eigenen Server.
 
 ## Ablauf
