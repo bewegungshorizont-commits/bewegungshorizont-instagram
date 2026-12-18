@@ -1,0 +1,34 @@
+{
+ "n": 19,
+ "kicker": "Wissen  /  19 von 36",
+ "cat": "HRV & Smartwatch",
+ "cover": "Deine Uhr sagt Stress. Stimmt das?",
+ "slides": [
+  [
+   "Vielleicht.",
+   "Die Uhr schätzt aus den Abständen zwischen deinen Herzschlägen, wie erholt du bist. Den Grund kennt sie nicht."
+  ],
+  [
+   "20 bis 30 Millisekunden",
+   "Um so kleine Unterschiede geht es. Für Sensoren am Handgelenk ist das meist zu fein, ein Brustgurt misst genauer."
+  ],
+  [
+   "Alles funkt dazwischen.",
+   "Schlaf, Kaffee, Essen, Atmung, das Training von gestern und sogar eine volle Blase verändern den Wert."
+  ],
+  [
+   "Keine Diagnose",
+   "Ein schlechter Wert macht dich nicht krank. Ein guter heißt nicht, dass alles in Ordnung ist."
+  ],
+  [
+   "Schau auf den Trend.",
+   "Miss morgens, in Ruhe, immer gleich. Und frag dich zuerst: Wie habe ich geschlafen, wie fühle ich mich?"
+  ]
+ ],
+ "var": "A",
+ "obs": false,
+ "src": "Hutterer 2026, Übersicht zur Herzratenvariabilität, Deutsche Zeitschrift für Sportmedizin",
+ "scene": 19,
+ "tone": 1,
+ "caption": "DEINE UHR SAGT STRESS. STIMMT DAS?\n\nDu fühlst dich blendend, und die Uhr meldet: Stress. Wem glaubst du? Im Zweifel dir. Der Wert kann über Wochen einen Trend zeigen, an einem einzelnen Morgen sagt er wenig. Vielleicht war es nur der Kaffee. Hat deine Uhr dich schon mal ins Grübeln gebracht?\n\nBewegungshorizont in Grünberg: betreutes Training, Prävention und verständliche Informationen. Mehr über den Link in der Bio.\n\n#Bewegungshorizont #HRV #Smartwatch #Grünberg #Mittelhessen\n\nWISSENSCHAFTLICHE QUELLEN\nHutterer 2026, Übersicht zur Herzratenvariabilität, Deutsche Zeitschrift für Sportmedizin\nDZSM: https://www.zeitschrift-sportmedizin.de/herzratenvariabilitaet-im-check-wo-die-hrv-an-ihre-grenzen-stoesst/"
+}
