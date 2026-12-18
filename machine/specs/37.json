@@ -1,0 +1,33 @@
+{
+ "n": 37,
+ "cat": "Gelenke & Arthrose",
+ "cover": "Arthrose: Gelenk lieber schonen?",
+ "slides": [
+  [
+   "Irrtum.",
+   "Angepasstes Training gehört bei Arthrose in der Regel zur Basistherapie. Dauerhaft schonen ist keine Lösung."
+  ],
+  [
+   "Training für alle Betroffenen",
+   "Die britische NICE-Leitlinie empfiehlt allen mit Arthrose angepasstes Training: Muskeln kräftigen, Ausdauer verbessern."
+  ],
+  [
+   "Anfangs kann es mehr wehtun.",
+   "Das ist nicht automatisch ein Schaden. Regelmäßiges Training hilft den Gelenken langfristig, sagt die Leitlinie."
+  ],
+  [
+   "Schonen hat seinen Platz.",
+   "Bei heißem oder dickem Gelenk, frischer Verletzung oder nach einer OP gelten andere Regeln. Dann zuerst ärztlich abklären."
+  ],
+  [
+   "Dosieren statt meiden.",
+   "Steigere Wiederholungen, Gewicht oder Bewegungsumfang Schritt für Schritt. Rad oder Wasser eignen sich als Einstieg."
+  ]
+ ],
+ "var": "A",
+ "obs": false,
+ "src": "NICE 2022, Leitlinie Arthrose (NG226); Moseng et al. 2024, EULAR-Empfehlungen Hüft- und Kniearthrose",
+ "scene_file": "scenes/37.py",
+ "caption": "ARTHROSE: GELENK LIEBER SCHONEN?\n\nDas Knie meldet sich, also weniger gehen, keine Treppen, kein Training? Klingt vernünftig, ist auf Dauer aber der falsche Weg. Die Leitlinien setzen bei Arthrose auf angepasstes Training: Muskeln kräftigen, Ausdauer verbessern, Schritt für Schritt steigern. Anfangs kann es mehr wehtun, langfristig profitieren die Gelenke. Ist das Gelenk heiß, dick oder frisch verletzt, gilt zuerst: ärztlich abklären. Welche Bewegung tut deinen Gelenken gut?\n\nBewegungshorizont in Grünberg: betreutes Training, Prävention und verständliche Informationen. Mehr über den Link in der Bio.\n\n#Bewegungshorizont #Arthrose #Gelenkgesundheit #Grünberg #Mittelhessen\n\nWISSENSCHAFTLICHE QUELLEN\nNICE (2022). Osteoarthritis in over 16s: diagnosis and management (NG226). https://www.nice.org.uk/guidance/ng226\nMoseng T, Vliet Vlieland TPM, Battista S et al. (2024). EULAR recommendations for the non-pharmacological core management of hip and knee osteoarthritis: 2023 update. Ann Rheum Dis 83:730–740. https://doi.org/10.1136/ard-2023-225041",
+ "pruefung": "Buch Eintrag 3 (Urteil: Irrtum). NICE NG226 Empfehlungen 1.2.2, 1.3.1, 1.3.3 und EULAR 2023 (Ann Rheum Dis 2024;83:730–740) online gegengeprüft."
+}
