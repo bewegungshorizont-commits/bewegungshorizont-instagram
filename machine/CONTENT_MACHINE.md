@@ -1,6 +1,6 @@
 # Content-Maschine Bewegungshorizont
 
-Wöchentlicher Ablauf, der aus neuen Artikeln der Deutschen Zeitschrift für Sportmedizin (DZSM, https://www.zeitschrift-sportmedizin.de/) Instagram-Karussells im Bewegungshorizont-Layout baut und sie als **Entwurf** in Metricool ablegt. Ste prüft jeden Entwurf und plant ihn selbst ein. Nichts wird ohne seine Freigabe veröffentlicht.
+Wöchentlicher Ablauf, der aus zwei Quellen Instagram-Karussells im Bewegungshorizont-Layout baut – aus neuen Artikeln der Deutschen Zeitschrift für Sportmedizin (DZSM, https://www.zeitschrift-sportmedizin.de/) und aus Stes Buchmanuskript „Vorsicht, Sie könnten stärker werden“ (privates Repository) – und sie als **Entwurf** in Metricool ablegt. Ste prüft jeden Entwurf und plant ihn selbst ein. Nichts wird ohne seine Freigabe veröffentlicht.
 
 ## Feste Eckdaten
 
@@ -12,17 +12,35 @@ Wöchentlicher Ablauf, der aus neuen Artikeln der Deutschen Zeitschrift für Spo
 
 ## Ablauf
 
-1. **Repository holen.** `add_repo` für `bewegungshorizont-commits/bewegungshorizont-instagram` mit Schreibzugriff, klonen, diese Datei lesen.
-2. **Themen finden.** Startseite der DZSM lesen („Neueste Beiträge“ und folgende Artikel). Alles, was in `machine/themen.csv` schon steht, ist verbraucht. Geeignet sind Themen für Erwachsene ab etwa 40, Reha, Prävention, Krafttraining, Alltag, Schmerz, Ernährung rund ums Training. Ungeeignet: reine Labor- oder Spitzensportthemen, Themen der letzten 8 Wochen ein zweites Mal, Inhalte, die nur mit Arzneimittel-Empfehlungen funktionieren. Gibt es keinen passenden neuen Artikel, nichts bauen und das melden.
-3. **Fakten prüfen.** DZSM-Artikel vollständig lesen. Originalstudie über DOI oder PubMed suchen und die Kernzahlen gegenprüfen: Teilnehmerzahl, Dauer, Design (RCT, Beobachtung, Übersicht), Effekt. Beobachtungsstudien nur als Zusammenhang formulieren (`"obs": true`). Was nicht prüfbar war, in `pruefung` notieren.
-4. **Texte schreiben** (Regeln unten) und `machine/specs/NN.json` anlegen.
-5. **Illustration zeichnen.** `machine/scenes/_beispiel.py` nach `machine/scenes/NN.py` kopieren und eine eigene Szene bauen (Stilregeln unten). In der Spezifikation `"scene_file": "scenes/NN.py"`.
-6. **Rendern.** `python3 machine/render_post.py /tmp/render machine/specs/NN.json`. `_report.json` muss leer sein. Jede der 7 PNGs mit dem Read-Werkzeug ansehen. Bei Überlauf Text kürzen, nie die Schrift verkleinern.
-7. **Ablegen.** PNGs nach `posts/NN/1.png` … `7.png`, Caption nach `posts/NN/caption.txt`, committen, pushen, Commit-SHA merken.
-8. **Termin bestimmen.** Letztes Datum in `machine/themen.csv` nehmen, nächsten freien Dienstag oder Freitag danach wählen. Mit `getScheduledPosts` (Zeitraum höchstens 2 Monate je Abfrage) prüfen, dass der Termin frei ist.
-9. **Metricool-Entwurf anlegen** mit `createScheduledPost` (Vorlage unten), `draft: true`.
-10. **Themenliste fortschreiben.** Zeile in `machine/themen.csv` ergänzen (Status `Entwurf`), committen, pushen.
-11. **Melden.** Kurze Zusammenfassung an Ste: Titel, geplanter Termin, Link in den Metricool-Planer, Prüfstatus, offene Punkte. Hinweis: „Entwurf in Metricool öffnen, prüfen und auf Planen tippen.“
+1. **Repositories holen.** `add_repo` für `bewegungshorizont-commits/bewegungshorizont-instagram` mit Schreibzugriff, klonen, diese Datei lesen. Außerdem `bewegungshorizont-commits/bewegungshorizont-buch` (privat, nur lesen) anhängen und klonen. Klappt das nicht, nur mit der DZSM arbeiten und das in der Meldung sagen.
+2. **Quellen mischen.** Pro Woche möglichst ein Karussell aus der DZSM und eines aus dem Buch. Gibt es keinen passenden neuen DZSM-Artikel, zwei aus dem Buch. Buchregeln siehe Abschnitt „Quelle Buch“.
+3. **DZSM-Themen finden.** Startseite der DZSM lesen („Neueste Beiträge“ und folgende Artikel). Alles, was in `machine/themen.csv` schon steht, ist verbraucht, auch inhaltlich gleiche Themen aus der anderen Quelle. Geeignet sind Themen für Erwachsene ab etwa 40, Reha, Prävention, Krafttraining, Alltag, Schmerz, Ernährung rund ums Training. Ungeeignet: reine Labor- oder Spitzensportthemen, Themen der letzten 8 Wochen ein zweites Mal, Inhalte, die nur mit Arzneimittel-Empfehlungen funktionieren. Gibt es keinen passenden neuen Artikel, stattdessen einen weiteren Buch-Eintrag nehmen.
+4. **Fakten prüfen.** Bei Buch-Themen gilt der Eintrag; Zahlen, die nicht im Eintrag stehen, an der genannten Quelle prüfen. Bei DZSM-Themen den Artikel vollständig lesen. Originalstudie über DOI oder PubMed suchen und die Kernzahlen gegenprüfen: Teilnehmerzahl, Dauer, Design (RCT, Beobachtung, Übersicht), Effekt. Beobachtungsstudien nur als Zusammenhang formulieren (`"obs": true`). Was nicht prüfbar war, in `pruefung` notieren.
+5. **Texte schreiben** (Regeln unten) und `machine/specs/NN.json` anlegen.
+6. **Illustration zeichnen.** `machine/scenes/_beispiel.py` nach `machine/scenes/NN.py` kopieren und eine eigene Szene bauen (Stilregeln unten). In der Spezifikation `"scene_file": "scenes/NN.py"`.
+7. **Rendern.** `python3 machine/render_post.py /tmp/render machine/specs/NN.json`. `_report.json` muss leer sein. Jede der 7 PNGs mit dem Read-Werkzeug ansehen. Bei Überlauf Text kürzen, nie die Schrift verkleinern.
+8. **Ablegen.** PNGs nach `posts/NN/1.png` … `7.png`, Caption nach `posts/NN/caption.txt`, committen, pushen, Commit-SHA merken.
+9. **Termin bestimmen.** Letztes Datum in `machine/themen.csv` nehmen, nächsten freien Dienstag oder Freitag danach wählen. Mit `getScheduledPosts` (Zeitraum höchstens 2 Monate je Abfrage) prüfen, dass der Termin frei ist.
+10. **Metricool-Entwurf anlegen** mit `createScheduledPost` (Vorlage unten), `draft: true`.
+11. **Themenliste fortschreiben.** Zeile in `machine/themen.csv` ergänzen (Spalte Quelle: DZSM-URL oder `Buch NNN`, Status `Entwurf`), committen, pushen.
+12. **Melden.** Kurze Zusammenfassung an Ste: Titel, geplanter Termin, Link in den Metricool-Planer, Prüfstatus, offene Punkte. Hinweis: „Entwurf in Metricool öffnen, prüfen und auf Planen tippen.“
+
+## Quelle Buch
+
+Das private Repository `bewegungshorizont-buch` enthält die 103 Einträge des Buchmanuskripts als `buch_eintraege.json` und `eintraege/NNN.md`. Jeder Eintrag hat Prüfsatz, „Warum man ihn glaubt“, wahren Kern, „Wo die Aussage kippt“, Wissenschaft, Urteil, Praxis, Grenzen und Quellen.
+
+- **Vertraulich:** Das Buch ist noch nicht erschienen. Keine Buchtexte, keine JSON-Auszüge, keine Zitate ins öffentliche Repository kopieren. Ins öffentliche Repository kommen nur die fertigen Slides, die Caption, die Spezifikation und in `themen.csv` die Angabe `Buch NNN`.
+- **Kein Buchhinweis** auf Slides oder in der Caption, solange Ste das nicht freigibt.
+- **Auswahl:** nächster unverwendeter Eintrag, der zur Zielgruppe passt und sich nicht mit einem Thema in `themen.csv` überschneidet. Einträge 103 (Wissenschaftstheorie) und reine Gegenprüfsätze nur, wenn sie allein verständlich sind. Abwechseln zwischen den Buchteilen.
+- **Inhalt:** Das Urteil des Buchs gilt. Nichts schreiben, was dem Eintrag widerspricht. Zahlen nur, wenn sie im Eintrag stehen oder in der dort genannten Quelle nachgeprüft sind. Buchtext nicht wörtlich übernehmen, sondern in die Karussell-Sprache übersetzen.
+- **Zuordnung zu den Slides:**
+  - Cover: der Prüfsatz als Frage, wie Leute sie stellen („Schützt Schonung?“).
+  - Slide 2 (Die kurze Antwort): Überschrift = Urteil als Wort („Halbwahrheit.“, „Irrtum.“, „Kommt darauf an.“, „Weitgehend richtig.“, „Noch offen.“), Box = Kern des Urteilstexts.
+  - Slide 3 (Was die Daten zeigen): stärkster Beleg aus „Was die Wissenschaft heute sagt“, möglichst mit Zahl oder Leitlinie.
+  - Slide 4 (Genauer hinsehen): der wahre Kern.
+  - Slide 5 (Wichtige Einordnung): wo die Aussage kippt oder die wichtigste Grenze.
+  - Slide 6 (Für deinen Alltag): ein konkreter Punkt aus „Was heißt das fürs Training?“.
+- **Quellen:** `src` mit 1–3 tragenden Quellen des Eintrags in Kurzform (Leitlinie oder Übersichtsarbeit zuerst). In der Caption unter „WISSENSCHAFTLICHE QUELLEN“ die vollständigen Zitate dieser Quellen, keine DZSM-Zeile.
 
 ## Spezifikation (`machine/specs/NN.json`)
 

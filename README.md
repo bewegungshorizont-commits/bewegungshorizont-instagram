@@ -4,4 +4,4 @@ Bildablage für die Planung in Metricool. Je Beitrag ein Ordner unter `posts/NN/
 
 Zeitplan: `Zeitplan_Metricool.csv`.
 
-Content-Maschine (wöchentliche neue Karussells aus DZSM-Artikeln): `machine/CONTENT_MACHINE.md`.
+Content-Maschine (wöchentliche neue Karussells aus DZSM-Artikeln und einer privaten Buchquelle): `machine/CONTENT_MACHINE.md`.
