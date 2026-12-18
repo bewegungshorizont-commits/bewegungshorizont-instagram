@@ -32,11 +32,11 @@ html,body{width:1080px;height:1350px;overflow:hidden}
 body{font-family:Inter;color:#333D32;-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision}
 .s{position:relative;width:1080px;height:1350px;background:#fff}
 .s.dark{background:#333D32;color:#fff}
-.logo{position:absolute;left:78px;top:62px;width:338px}
+.logo{position:absolute;left:76px;top:54px;width:412px}
 .logobox{position:absolute;left:72px;top:54px;width:362px;height:122px;background:#fff;border-radius:12px}
 .logobox img{position:absolute;left:14px;top:9px;width:334px}
-.hd{position:absolute;left:546px;top:84px;font-weight:700;font-size:20px;letter-spacing:.03em;text-transform:uppercase;line-height:1}
-.hd b{display:block;margin-top:16px;font-weight:600;color:#CC0040}
+.hd{position:absolute;right:76px;top:113px;font-weight:700;font-size:28px;letter-spacing:.035em;text-transform:uppercase;line-height:1;text-align:right}
+.hd b{display:block;font-weight:700;color:#CC0040}
 .dark .hd b{color:#F7829E}
 .rule{position:absolute;left:76px;right:76px;top:222px;height:5px;background:#CC0040}
 .kick{position:absolute;left:76px;top:278px;font-weight:700;font-size:25px;letter-spacing:.04em;text-transform:uppercase;color:#CC0040;line-height:1.1}
@@ -129,7 +129,7 @@ def frame(dark, cat, page, inner, tag=None, cls=""):
     logo = f'<img class="logo" src="{LOGO_NEG}">' if dark else f'<img class="logo" src="{LOGO}">'
     t = f'<div class="tag">{e(tag)}</div>' if tag else ""
     return (f'<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><style>{CSS}</style></head><body>'
-            f'<div class="s{" dark" if dark else ""} {cls}">{logo}<div class="hd">Bewegungshorizont&nbsp;&nbsp;/&nbsp;&nbsp;Wissen<b>{e(cat)}</b></div>'
+            f'<div class="s{" dark" if dark else ""} {cls}">{logo}<div class="hd"><b>{e(cat)}</b></div>'
             f'<div class="rule"></div>{inner}{t}<div class="ft"></div><div class="fl">GESUNDHEIT IST TRAINIERBAR.</div>'
             f'<div class="fr">{page}&thinsp;/&thinsp;7</div></div></body></html>')
 
@@ -144,8 +144,6 @@ def tagline(k, p):
     return ["Wissen statt Mythen.",
             "Beobachtung ist nicht automatisch Ursache." if p["obs"] else "Zahlen brauchen Kontext.",
             "Wissenschaft richtig einordnen.", "Keine pauschalen Versprechen.", "Dranbleiben statt übertreiben."][k]
-
-
 
 def illu(spec):
     tone = spec.get("tone", spec["n"] % 3)
