@@ -1,0 +1,33 @@
+{
+ "n": 39,
+ "cat": "Krafttraining",
+ "cover": "Trainingspause: War alles umsonst?",
+ "slides": [
+  [
+   "Wohl nicht ganz.",
+   "Muskeln schrumpfen in der Pause. Doch es gibt Hinweise, dass sie sich an früheres Training erinnern und schneller zurückkommen."
+  ],
+  [
+   "8 Männer, 3 × 7 Wochen",
+   "Training, Pause, wieder Training. Erste Runde: plus 1,3 kg Muskelmasse in den Beinen. Zweite Runde nach der Pause: plus 2,0 kg."
+  ],
+  [
+   "Der Muskel merkt sich was.",
+   "An einigen Genen blieben Spuren des ersten Trainings auch in der Pause erhalten. Das könnte erklären, warum es beim zweiten Mal schneller ging."
+  ],
+  [
+   "Noch nicht bewiesen.",
+   "Nur 8 junge Männer, keine Vergleichsgruppe. Eine andere Studie mit 19 Erwachsenen fand beim Wiederaufbau keinen Vorteil."
+  ],
+  [
+   "Fang einfach wieder an.",
+   "Starte nach der Pause etwas leichter als zuletzt und steigere Woche für Woche. Nach Krankheit oder OP: erst ärztlich abklären."
+  ]
+ ],
+ "var": "A",
+ "obs": false,
+ "src": "Seaborne et al. 2018, Scientific Reports; Psilander et al. 2019, Journal of Applied Physiology; DZSM 12/2026",
+ "scene_file": "scenes/39.py",
+ "caption": "TRAININGSPAUSE: WAR ALLES UMSONST?\n\nUrlaub, Erkältung, viel Arbeit, und plötzlich ist das Training wochenlang liegen geblieben. Eine kleine Studie macht Mut: Acht junge Männer bauten nach einer Pause in der zweiten Trainingsrunde mehr Muskeln auf als in der ersten, und an einigen Genen blieben Spuren des alten Trainings erhalten. Bewiesen ist so ein Muskelgedächtnis beim Menschen aber nicht, eine andere Studie fand beim Wiederaufbau keinen Vorteil. Dort war das trainierte Bein nach 20 Wochen Pause allerdings noch stärker als das untrainierte. Wie lang war deine längste Trainingspause?\n\nBewegungshorizont in Grünberg: betreutes Training, Prävention und verständliche Informationen. Mehr über den Link in der Bio.\n\n#Bewegungshorizont #Krafttraining #Muskelaufbau #Grünberg #Mittelhessen\n\nWISSENSCHAFTLICHE QUELLEN\nSeaborne RA, Strauss J, Cocks M et al. (2018). Human Skeletal Muscle Possesses an Epigenetic Memory of Hypertrophy. Sci Rep 8:1898. https://doi.org/10.1038/s41598-018-20287-3\nPsilander N, Eftestøl E, Cumming KT et al. (2019). Effects of training, detraining, and retraining on strength, hypertrophy, and myonuclear number in human skeletal muscle. J Appl Physiol 126:1636–1645. https://doi.org/10.1152/japplphysiol.00917.2018\nDZSM: https://www.zeitschrift-sportmedizin.de/epigenetik-in-der-reha-wie-das-muskelgedaechtnis-die-heilung-beeinflussen-kann/",
+ "pruefung": "DZSM-Beitrag vollständig gelesen (online 20.12.2026; gekennzeichnete Sonderpublikation einer Reha-Klinik, ohne eigene Daten). Kernzahlen an der Originalstudie geprüft: Seaborne et al. 2018 (Sci Rep 8:1898, PMC5789890): 8 untrainierte Männer, 27,6 Jahre, je 7 Wochen Training/Pause/Training, 3×/Woche; DEXA-Magermasse Beine 19,47→20,74 kg (+6,5 %), Pause 19,83 kg, zweite Runde 21,85 kg (+2,0 kg; +12,4 % ggü. Ausgang); ein Teilnehmer schied in der zweiten Runde aus (n = 7); keine Kontrollgruppe; Methylierung (u. a. AXIN1, GRIK2, CAMK4, TRAF1) blieb in der Pause erhalten. Gegenbefund geprüft: Psilander et al. 2019 (J Appl Physiol 126:1636–1645): 19 Erwachsene (10 Frauen, 9 Männer, 25 Jahre), einbeiniges Training 10 Wochen, 20 Wochen Pause, 5 Wochen Wiedertraining; kein stärkerer Zuwachs im vortrainierten Bein, dieses aber zu Beginn des Wiedertrainings ca. 10 % stärker."
+}

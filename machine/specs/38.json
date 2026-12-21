@@ -1,0 +1,33 @@
+{
+ "n": 38,
+ "cat": "Hand & Nerven",
+ "cover": "Karpaltunnel: Hilft die Nachtschiene?",
+ "slides": [
+  [
+   "Kaum besser als eine Bandage.",
+   "Eine feste Nachtschiene linderte die Beschwerden nicht besser als eine weiche Bandage, die das Handgelenk frei beweglich ließ."
+  ],
+  [
+   "142 Menschen, 12 Wochen",
+   "Per Los verteilt. Auf einer Skala von 1 bis 5 sanken die Beschwerden um 0,36 mit Schiene und 0,28 mit Bandage. Spürbar ist erst etwa 0,9."
+  ],
+  [
+   "Die OP blieb oft nötig.",
+   "Nach einem Jahr war gut die Hälfte operiert: 57 Prozent mit Schiene, 51 Prozent mit Bandage. Der Unterschied kann Zufall sein."
+  ],
+  [
+   "Nicht das letzte Wort.",
+   "Teilnehmen durften nur Menschen zwischen 25 und 65 ohne Vorbehandlung. Nach 6 Wochen lag die Schiene leicht vorn, nach 12 Wochen nicht mehr."
+  ],
+  [
+   "Taube Finger ernst nehmen.",
+   "Kribbeln oder Taubheit in Daumen, Zeige- und Mittelfinger, vor allem nachts? Ärztlich abklären. Bei schwachem Griff nicht lange warten."
+  ]
+ ],
+ "var": "B",
+ "obs": false,
+ "src": "Atroshi et al. 2026, NEJM Evidence; DZSM 11/2026",
+ "scene_file": "scenes/38.py",
+ "caption": "KARPALTUNNEL: HILFT DIE NACHTSCHIENE?\n\nNachts kribbeln die Finger, und oft heißt es zuerst: Schiene tragen. Eine schwedische Studie mit 142 Betroffenen hat das gegen eine weiche Bandage getestet, die das Handgelenk frei ließ: Beide Gruppen besserten sich nur wenig, nach einem Jahr war jeweils gut die Hälfte operiert. Ob einzelne doch von der Schiene profitieren, kann die Studie nicht ausschließen. Taube Finger oder ein schwacher Griff gehören ärztlich abgeklärt. Hast du schon mal eine Schiene getragen?\n\nBewegungshorizont in Grünberg: Wir machen Trainings- und Gesundheitswissen verständlich. Mehr über den Link in der Bio.\n\n#Bewegungshorizont #Karpaltunnel #Handgesundheit #Grünberg #Mittelhessen\n\nWISSENSCHAFTLICHE QUELLEN\nAtroshi I, Nordenskjöld J, Möllestam K (2026). Wrist Splinting versus a Placebo Soft Bandage for Carpal Tunnel Syndrome. NEJM Evidence 5(4). https://doi.org/10.1056/EVIDoa2500261\nDZSM: https://www.zeitschrift-sportmedizin.de/karpaltunnelsyndrom-naechtliche-handgelenksschiene-ohne-langfristigen-nutzen/",
+ "pruefung": "DZSM-Artikel vollständig gelesen (online 08.11.2026). Originalstudie: RCT, 142 Teilnehmende (Schiene 70, Bandage 72), 25–65 Jahre, primär idiopathisches KTS ohne Vorbehandlung; CTS-6-Score 2,81→2,45 (Schiene) vs. 2,80→2,52 (Bandage), adjustierte Differenz 0,08 (95%-KI −0,15 bis 0,31), MCID 0,9; OP nach 1 Jahr 57,1 % vs. 51,4 % (RR 1,10; 0,81–1,48). Zahlen über Studienzusammenfassungen (Medical Dialogues, Straight Healthcare, Epocrates) und Studienprotokoll (Atroshi et al. 2019, Trials, ISRCTN81836603) gegengeprüft. NEJM-Evidence-Volltext und PubMed-Abstract (PMID 41874253) waren nicht abrufbar; DOI laut DZSM."
+}
