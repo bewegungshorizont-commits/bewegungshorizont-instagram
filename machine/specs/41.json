@@ -1,0 +1,33 @@
+{
+ "n": 41,
+ "cat": "Kraft im Alter",
+ "cover": "Im Alter schnell trainieren: Zu gefährlich?",
+ "slides": [
+  [
+   "Halbwahrheit.",
+   "Zügiges Krafttraining mit passendem Gewicht und sauberer Technik kann auch im Alter sinnvoll sein. Schnell heißt nicht maximal oder unkontrolliert."
+  ],
+  [
+   "20 Studien, 566 Menschen",
+   "Im Schnitt 70 Jahre alt und selbstständig. Wer beim Anheben möglichst zügig drückte, schnitt in Funktionstests etwas besser ab als mit langsamem Training."
+  ],
+  [
+   "Vorsicht hat ihren Grund.",
+   "Bei Gebrechlichkeit, Osteoporose oder hohem Sturzrisiko ändert sich die Übungswahl. Und zur Sicherheit gibt es weniger Daten als zur Wirkung."
+  ],
+  [
+   "Der Alltag ist nicht langsam.",
+   "Aufstehen, eine Stufe nehmen, einen Fehltritt abfangen: Das braucht schnelle Kraft. Ein pauschales Verbot lässt genau das untrainiert."
+  ],
+  [
+   "Zügig hoch, langsam runter.",
+   "Steh vom Stuhl so zügig auf, wie es sicher geht, und setz dich in zwei bis drei Sekunden hin. Bei Osteoporose oder Herzerkrankung: vorher abklären."
+  ]
+ ],
+ "var": "A",
+ "obs": false,
+ "src": "Balachandran et al. 2022, JAMA Network Open; Radaelli et al. 2023, Sports Medicine",
+ "scene_file": "scenes/41.py",
+ "caption": "IM ALTER SCHNELL TRAINIEREN: ZU GEFÄHRLICH?\n\nMit 70 lieber alles ganz langsam? Das klingt vorsichtig, lässt aber etwas aus: Aufstehen, eine Stufe nehmen oder einen Stolperer abfangen geht im Alltag schnell. In 20 Studien mit 566 Menschen um die 70 schnitt zügiges Krafttraining bei Funktionstests etwas besser ab als langsames. Die Datenlage ist noch dünn, und bei Osteoporose, Herzerkrankung oder häufigen Stürzen gehört die Übungswahl vorher abgeklärt. Wie zügig stehst du von einem Stuhl auf?\n\nBewegungshorizont in Grünberg: betreutes Training, Prävention und verständliche Informationen. Mehr über den Link in der Bio.\n\n#Bewegungshorizont #KraftImAlter #Krafttraining #Grünberg #Mittelhessen\n\nWISSENSCHAFTLICHE QUELLEN\nBalachandran AT, Steele J, Angielczyk D, Belio M, Schoenfeld BJ, Quiles N, Askin N, Abou-Setta AM (2022). Comparison of Power Training vs Traditional Strength Training on Physical Function in Older Adults: A Systematic Review and Meta-analysis. JAMA Netw Open 5(5):e2211623. https://doi.org/10.1001/jamanetworkopen.2022.11623\nRadaelli R, Trajano GS, Freitas SR, Izquierdo M, Cadore EL, Pinto RS (2023). Power Training Prescription in Older Individuals: Is It Safe and Effective to Promote Neuromuscular Functional Improvements? Sports Med 53:569–576. https://doi.org/10.1007/s40279-022-01758-0",
+ "pruefung": "Quelle Buch 015 (Eintrag gelesen, Urteil Halbwahrheit übernommen; kein Buchtext übernommen). Kernzahlen an der im Eintrag genannten Quelle geprüft (PMC9096601, PMID 35544136): Balachandran AT et al., JAMA Netw Open 2022;5(5):e2211623 – Metaanalyse, 20 RCTs, 566 gesunde, selbstständig lebende Ältere, Alter im Mittel 70,1 Jahre (65 % Frauen); körperliche Funktion (13 RCTs, 383 Personen) SMD 0,30 (95%-KI 0,05 bis 0,54) zugunsten Powertraining; Evidenzsicherheit niedrig (GRADE). Powertraining = konzentrisch so schnell wie möglich, exzentrisch kontrolliert ca. 2–3 s, meist 40–70 % 1RM. Unerwünschte Ereignisse lückenhaft berichtet (14 von 20 RCTs), selten, keine schweren. Radaelli R et al., Sports Med 2023;53:569–576, DOI 10.1007/s40279-022-01758-0 (Zitat über Springer-Referenzliste bestätigt; Volltext nicht gelesen). Praxisbeispiel Stuhl-Aufstehen ist Übertragung des Prinzips 'konzentrisch zügig, exzentrisch kontrolliert', nicht eigenes Studienergebnis."
+}
