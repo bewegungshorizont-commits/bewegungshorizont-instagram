@@ -1,0 +1,33 @@
+{
+ "n": 40,
+ "cat": "Nacken & Haltung",
+ "cover": "Nacken tut weh: Ist die Haltung schuld?",
+ "slides": [
+  [
+   "Eher nicht allein.",
+   "Bei Menschen, die viel zocken, hing ein vorgeschobener Kopf nicht mit mehr Nackenschmerzen zusammen. Nackenschmerz hat meist mehrere Ursachen."
+  ],
+  [
+   "77 Gamer, 18 bis 40",
+   "Alle zockten mindestens 10 Stunden pro Woche. Gut jeder Vierte hatte einen vorgeschobenen Kopf, gemessen am Winkel auf einem Seitenfoto."
+  ],
+  [
+   "Haltung erklärt wenig.",
+   "Wer den Kopf weiter vorschob, hatte nicht öfter Nackenschmerzen. Betroffen waren eher die, die schon viele Jahre spielten."
+  ],
+  [
+   "Nur eine Momentaufnahme.",
+   "Fast nur junge Männer, keine Vergleichsgruppe ohne Gaming. Ob das für Ältere am Schreibtisch gilt, zeigt die Studie nicht."
+  ],
+  [
+   "Beweg dich zwischendurch.",
+   "Wechsle die Haltung oft, steh auf, bewege Kopf und Schultern. Kribbeln, Taubheit oder Schmerz bis in den Arm: ärztlich abklären."
+  ]
+ ],
+ "var": "B",
+ "obs": true,
+ "src": "Soffner et al. 2026, Deutsche Zeitschrift für Sportmedizin 7/2026",
+ "scene_file": "scenes/40.py",
+ "caption": "NACKEN TUT WEH: IST DIE HALTUNG SCHULD?\n\nKopf vorgeschoben, Schultern rund, stundenlang vor dem Bildschirm: Schnell heißt es, daher kommt der Nackenschmerz. Forschende aus Wuppertal haben 77 Menschen untersucht, die mindestens zehn Stunden pro Woche zocken. Dort hing die Kopfhaltung nicht mit Nackenschmerzen zusammen, häufiger tat ohnehin der untere Rücken weh. Es war aber nur eine Momentaufnahme, fast nur mit jungen Männern. Wie viele Stunden am Tag schaust du auf einen Bildschirm?\n\nKribbeln, Taubheit oder Schmerzen bis in den Arm: ärztlich abklären lassen.\n\nBewegungshorizont in Grünberg: Wir machen Trainings- und Gesundheitswissen verständlich. Mehr über den Link in der Bio.\n\n#Bewegungshorizont #Nackenschmerzen #Haltung #Grünberg #Mittelhessen\n\nWISSENSCHAFTLICHE QUELLEN\nSoffner M, Tomschi F, Hilberg T (2026). Beyond \"Gamer Neck\": Forward Head Posture and Musculoskeletal Pain in Video Game Players: A Clinical Cross-Sectional Study. Dtsch Z Sportmed 77(7):255–260. https://doi.org/10.5960/dzsm.2026.685\nDZSM: https://www.zeitschrift-sportmedizin.de/gamer-neck-auf-dem-pruefstand-forward-head-posture-und-muskuloskelettale-schmerzen-bei-videospielern-nackenschmerzen/",
+ "pruefung": "DZSM-Kurzfassung gelesen (Dez. 2026, KI-generierte Zusammenfassung einer DZSM-Originalarbeit). Kernzahlen am Original-PDF geprüft: Soffner M, Tomschi F, Hilberg T, Dtsch Z Sportmed 2026; 77(7):255–260, DOI 10.5960/dzsm.2026.685 (Universität Wuppertal). Querschnittsstudie (Beobachtung), April 2023 bis Februar 2026; n = 77 (92,2 % Männer), Median 24 Jahre, Einschluss 18–40 Jahre, ≥10 h Gaming/Woche seit ≥2 Jahren. FHP (CVA < 48°) bei 27,3 % (21/77), medianer CVA 51,6°. Aktuelle Schmerzen 42,9 %; unterer Rücken 26,0 %, Nacken 13,0 %; Nackenschmerz mit FHP 9,5 % vs. ohne 14,3 % (p = 0,72). Keine Korrelation von CVA mit Spielzeit, Spieljahren oder Sitzzeit; Personen mit Nackenschmerzen spielten länger (Median 19,5 vs. 13,0 Jahre, p < 0,01). Limitationen laut Autoren: Querschnitt, keine Kontrollgruppe ohne Gaming, jung und überwiegend männlich, CVA-Grenzwert uneinheitlich. Der Rat zu Haltungswechseln ist allgemeine Alltagsempfehlung, nicht Ergebnis der Studie."
+}
