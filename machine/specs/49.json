@@ -1,0 +1,33 @@
+{
+ "n": 49,
+ "cat": "Alltagsbewegung",
+ "cover": "Erst ab 10.000 Schritten gesund?",
+ "slides": [
+  [
+   "Irrtum.",
+   "Schon um 7.000 Schritte am Tag gingen in Studien mit klaren Vorteilen für die Gesundheit einher. Mehr kann weiter nützen, der Zusatznutzen wird kleiner."
+  ],
+  [
+   "47 Prozent weniger",
+   "So viel niedriger lag das Sterberisiko mit 7.000 statt 2.000 Schritten am Tag, ähnlich wie bei 10.000. Auswertung von 57 Studien."
+  ],
+  [
+   "Die 10.000 haben ihren Wert.",
+   "Als Tagesziel ist die runde Zahl leicht zu merken und motiviert viele. Zusätzliche Schritte können auch darüber noch nützen."
+  ],
+  [
+   "Zusammenhang, kein Beweis.",
+   "Wer mehr geht, ist oft auch sonst gesünder. Die Studien zeigen Zusammenhänge, keine persönliche Pflichtzahl."
+  ],
+  [
+   "Starte bei deiner Zahl.",
+   "Schau, wie viele Schritte du heute schaffst, und leg nach und nach etwas drauf, zum Beispiel 1.000 pro Tag. Jeder Schritt über deinem Start zählt."
+  ]
+ ],
+ "var": "A",
+ "obs": true,
+ "src": "Ding et al. 2025, The Lancet Public Health",
+ "scene_file": "scenes/49.py",
+ "caption": "ERST AB 10.000 SCHRITTEN GESUND?\n\n10.000 Schritte gelten vielen als Pflicht, alles darunter als verloren. Eine Auswertung von 57 Studien sieht das anders: Mit 7.000 statt 2.000 Schritten am Tag lag das Sterberisiko 47 Prozent niedriger, ähnlich wie bei 10.000. Das sind Zusammenhänge aus Beobachtungsstudien, keine persönliche Pflichtzahl. Wie viele Schritte gehst du an einem normalen Tag?\n\nBewegungshorizont in Grünberg: betreutes Training, Prävention und verständliche Informationen. Mehr über den Link in der Bio.\n\n#Bewegungshorizont #Schritte #Alltagsbewegung #Grünberg #Mittelhessen\n\nWISSENSCHAFTLICHE QUELLEN\nDing D, et al. (2025). Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis. Lancet Public Health. https://doi.org/10.1016/S2468-2667(25)00164-1",
+ "pruefung": "Quelle Buch 075 (Eintrag gelesen, Urteil übernommen; kein Buchtext übernommen). Ding D et al., Lancet Public Health 2025, DOI 10.1016/S2468-2667(25)00164-1: 57 Studien; 7.000 vs. 2.000 Schritte/Tag: Gesamtsterblichkeit −47 % (nahezu wie bei 10.000), Demenz −38 %; Zusatznutzen über 7.000 meist gering. Geprüft über Pressemitteilung Univ. Sydney und ScienceDaily (Journal Reference mit DOI); Volltext/Abstract wegen Captcha nicht gelesen, Ko-Autoren nach dem Erstautor nicht verifiziert. Beobachtungsdaten."
+}

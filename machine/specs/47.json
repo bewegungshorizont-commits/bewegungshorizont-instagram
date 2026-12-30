@@ -1,0 +1,33 @@
+{
+ "n": 47,
+ "cat": "Beweglichkeit",
+ "cover": "Krafttraining: Macht es steif?",
+ "slides": [
+  [
+   "Irrtum.",
+   "Krafttraining macht nicht automatisch unbeweglich. Mit passenden Übungen über einen großen Bewegungsweg kann es die Beweglichkeit sogar verbessern."
+  ],
+  [
+   "55 Studien, 2.756 Menschen",
+   "Krafttraining mit Zusatzgewicht verbesserte die Beweglichkeit ähnlich gut wie Dehnen. Nur mit dem eigenen Körpergewicht zeigte sich kein klarer Effekt."
+  ],
+  [
+   "Der Weg zählt.",
+   "Entscheidend ist, welchen Bewegungsweg du trainierst. Beweglichkeit wächst vor allem dort, wo du dich unter Last auch bewegst."
+  ],
+  [
+   "Nicht für jedes Ziel genug.",
+   "Die Teilnehmenden waren im Schnitt 24 Jahre alt. Wer ein bestimmtes Beweglichkeitsziel hat, braucht oft zusätzlich gezieltes Üben."
+  ],
+  [
+   "Nutze den ganzen Weg.",
+   "Trainiere über den Bewegungsweg, den du im Alltag brauchst, kontrolliert und schmerzfrei. Dehnen darfst du zusätzlich, wenn es dir hilft."
+  ]
+ ],
+ "var": "A",
+ "obs": false,
+ "src": "Alizadeh et al. 2023, Sports Medicine",
+ "scene_file": "scenes/47.py",
+ "caption": "KRAFTTRAINING: MACHT ES STEIF?\n\nViele fürchten, durch Hanteltraining unbeweglich zu werden. Eine Übersichtsarbeit über 55 Studien fand das Gegenteil: Krafttraining mit Zusatzgewicht verbesserte die Beweglichkeit ähnlich gut wie Dehnen. Entscheidend ist, dass du dich dabei über einen großen Bewegungsweg bewegst. Die Teilnehmenden waren allerdings meist jung. Welche Bewegung fällt dir im Alltag schwer?\n\nBewegungshorizont in Grünberg: betreutes Training, Prävention und verständliche Informationen. Mehr über den Link in der Bio.\n\n#Bewegungshorizont #Beweglichkeit #Krafttraining #Grünberg #Mittelhessen\n\nWISSENSCHAFTLICHE QUELLEN\nAlizadeh S, Daneshjoo A, Zahiri A, Hadjizadeh Anvar S, Goudini R, Hicks JP, Konrad A, Behm DG (2023). Resistance Training Induces Improvements in Range of Motion: A Systematic Review and Meta-Analysis. Sports Med 53(3):707–722. https://doi.org/10.1007/s40279-022-01804-x",
+ "pruefung": "Quelle Buch 053 (Eintrag gelesen, Urteil übernommen; kein Buchtext übernommen). Alizadeh S et al., Sports Med 2023;53(3):707–722 (PMC9935664): 55 Studien, 2.756 Teilnehmende, Alter im Mittel 23,9; Krafttraining vs. Kontrolle ES 0,73 (95%-KI 0,55–0,91); kein Unterschied zu Dehntraining (ES 0,08, p = 0,79); Körpergewichtstraining allein ohne signifikante ROM-Verbesserung."
+}

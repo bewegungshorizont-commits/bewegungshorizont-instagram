@@ -1,0 +1,33 @@
+{
+ "n": 48,
+ "cat": "Ernährung & Training",
+ "cover": "Mehr Protein, mehr Muskeln?",
+ "slides": [
+  [
+   "Halbwahrheit.",
+   "Protein unterstützt den Muskelaufbau, wenn Training und Ernährung passen. Mehr ist aber nicht automatisch besser."
+  ],
+  [
+   "49 Studien, 1.863 Menschen",
+   "Zusätzliches Protein zum Krafttraining brachte im Schnitt 0,3 kg mehr fettfreie Masse. Ab etwa 1,6 g pro Kilo am Tag war kein Zuwachs mehr nachweisbar."
+  ],
+  [
+   "Protein zählt wirklich.",
+   "Muskeln brauchen Eiweiß. Wer bisher eher wenig davon isst, kann mit mehr Protein beim Krafttraining zusätzlich profitieren."
+  ],
+  [
+   "Das Etikett zählt nicht.",
+   "„High Protein“ auf Pudding oder Brot macht kein Muskelprodukt. Und der Shake muss nicht in den ersten Minuten nach dem Training getrunken werden."
+  ],
+  [
+   "Erst trainieren, dann zählen.",
+   "Verteile eiweißreiche Mahlzeiten über den Tag. Bei Nierenerkrankung oder ärztlich verordneter Diät: Eiweißmenge vorher abklären."
+  ]
+ ],
+ "var": "A",
+ "obs": false,
+ "src": "Morton et al. 2018, British Journal of Sports Medicine",
+ "scene_file": "scenes/48.py",
+ "caption": "MEHR PROTEIN, MEHR MUSKELN?\n\n„High Protein“ steht inzwischen auf Pudding, Brot und Müsli. Eine große Auswertung von 49 Studien zeigt: Zusätzliches Protein zum Krafttraining brachte im Schnitt 0,3 kg mehr fettfreie Masse, ab etwa 1,6 g pro Kilo Körpergewicht am Tag war kein weiterer Zuwachs mehr nachweisbar. Der stärkste Reiz bleibt das Training selbst. Wie viel Eiweiß steckt in deinem Frühstück?\n\nBewegungshorizont in Grünberg: betreutes Training, Prävention und verständliche Informationen. Mehr über den Link in der Bio.\n\n#Bewegungshorizont #Protein #Muskelaufbau #Grünberg #Mittelhessen\n\nWISSENSCHAFTLICHE QUELLEN\nMorton RW, Murphy KT, McKellar SR, Schoenfeld BJ, Henselmans M, Helms E, Aragon AA, Devries MC, Banfield L, Krieger JW, Phillips SM (2018). A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. Br J Sports Med 52(6):376–384. https://doi.org/10.1136/bjsports-2017-097608",
+ "pruefung": "Quelle Buch 100 (Eintrag gelesen, Urteil übernommen; kein Buchtext übernommen). Morton RW et al., Br J Sports Med 2018;52(6):376–384 (PMC5867436): 49 RCTs, 1.863 Teilnehmende; fettfreie Masse +0,30 kg (0,09–0,52), 1RM +2,49 kg; Breakpoint 1,62 g/kg/Tag (95%-KI 1,03–2,20, p = 0,079); Effekt bei Älteren/Untrainierten kleiner; Krafttraining selbst der stärkere Reiz. Aussage zum Timing (kein enges Zeitfenster) laut Eintrag ohne Zahl übernommen, Quelle dazu nicht geprüft."
+}

@@ -1,0 +1,33 @@
+{
+ "n": 44,
+ "cat": "Kniebeuge & Technik",
+ "cover": "Kniebeuge: Dürfen die Knie über die Zehen?",
+ "slides": [
+  [
+   "Irrtum.",
+   "Knie über den Zehenspitzen sind nicht per se schädlich. Es ändert sich vor allem, welches Gelenk wie viel Last trägt."
+  ],
+  [
+   "28 Prozent mehr am Knie",
+   "So viel mehr Last trug das Knie in einer Messung, wenn es nach vorn durfte. Hielt man es zurück, stieg die Last an der Hüfte auf ein Vielfaches."
+  ],
+  [
+   "Die Regel hat einen Kern.",
+   "Mehr Knievorschub verändert die Hebel und kann das Knie stärker fordern. Bei Knieschmerzen oder nach einer OP kann es sinnvoll sein, ihn zu begrenzen."
+  ],
+  [
+   "Verbieten verschiebt nur.",
+   "Wer das Knie künstlich zurückhält, lässt die Kräfte nicht verschwinden. Sie landen an Hüfte und Rücken. Für gesunde Knie ist die Regel nicht begründet."
+  ],
+  [
+   "Lass das Knie wandern.",
+   "Behandle den Knievorschub als Stellschraube, nicht als Fehler. Bei Knieschmerzen oder nach einer OP: die passende Variante mit Anleitung finden."
+  ]
+ ],
+ "var": "A",
+ "obs": false,
+ "src": "Illmeier & Rechberger 2023, Journal of Clinical Medicine",
+ "scene_file": "scenes/44.py",
+ "caption": "KNIEBEUGE: DÜRFEN DIE KNIE ÜBER DIE ZEHEN?\n\n„Knie nie über die Zehenspitzen!“ hört man in fast jedem Kurs. Eine Übersichtsarbeit zeigt: Hält man das Knie künstlich zurück, verschwinden die Kräfte nicht, sie landen zu einem Vielfachen an der Hüfte. Für gesunde Knie ist die starre Regel deshalb nicht begründet. Bei Knieschmerzen oder nach einer OP kann eine Begrenzung trotzdem sinnvoll sein. Wo hast du die Regel zuerst gehört?\n\nBewegungshorizont in Grünberg: betreutes Training, Prävention und verständliche Informationen. Mehr über den Link in der Bio.\n\n#Bewegungshorizont #Kniebeuge #Krafttraining #Grünberg #Mittelhessen\n\nWISSENSCHAFTLICHE QUELLEN\nIllmeier G, Rechberger JS (2023). The Limitations of Anterior Knee Displacement during Different Barbell Squat Techniques: A Comprehensive Review. J Clin Med 12(8):2955. https://doi.org/10.3390/jcm12082955",
+ "pruefung": "Quelle Buch 041 (Eintrag gelesen, Urteil übernommen; kein Buchtext übernommen). Illmeier G, Rechberger JS, J Clin Med 2023;12(8):2955 (PMC10143703): Übersichtsarbeit; Begrenzung des Knievorschubs bei Gesunden nicht routinemäßig empfohlen (Ausnahme Knie-Reha). Zahlen aus der darin zitierten Messung (Fry et al. 2003): Kniemoment +28 % bei freiem Vorschub (150,1 vs. 117,3 Nm), Hüftmoment bei Begrenzung ca. +973 % (302,7 vs. 28,2 Nm, große Streuung) – deshalb auf Slide nur 'ein Vielfaches'. Primärstudie Fry 2003 nicht selbst gelesen; Fallzahl nicht geprüft."
+}

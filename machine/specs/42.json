@@ -1,0 +1,33 @@
+{
+ "n": 42,
+ "cat": "Rücken & Befund",
+ "cover": "MRT zeigt Verschleiß: Ist Belastung jetzt tabu?",
+ "slides": [
+  [
+   "Irrtum.",
+   "Ein MRT zeigt, wie Gewebe aussieht. Was du kannst und verträgst, zeigt es nicht. Das muss man testen."
+  ],
+  [
+   "96 Prozent mit 80 Jahren",
+   "So viele Menschen ohne Rückenschmerzen hatten im Bild Bandscheiben-Verschleiß. Mit 20 waren es schon 37 Prozent. Auswertung von 33 Studien."
+  ],
+  [
+   "Das Bild hat seinen Wert.",
+   "Nach Unfällen, bei Lähmungen oder anderen Warnzeichen kann ein MRT entscheidend sein. Ein Befund kann die Trainingsplanung verändern."
+  ],
+  [
+   "Befund ist nicht Schicksal.",
+   "Viele dieser Veränderungen gehören zum normalen Älterwerden und machen keine Beschwerden. Aus dem Bild allein folgt kein Bewegungsverbot."
+  ],
+  [
+   "Teste, was du kannst.",
+   "Aufstehen, tragen, bücken: Prüf mit Anleitung, was geht, und steigere langsam. Taubheit, Lähmung, Probleme mit Blase oder Darm: sofort ärztlich abklären."
+  ]
+ ],
+ "var": "B",
+ "obs": true,
+ "src": "Brinjikji et al. 2015, American Journal of Neuroradiology",
+ "scene_file": "scenes/42.py",
+ "caption": "MRT ZEIGT VERSCHLEISS: IST BELASTUNG JETZT TABU?\n\n„Degenerative Veränderungen“ steht im Befund, und plötzlich traut man sich kaum noch, etwas zu heben. Dabei finden sich solche Veränderungen auch bei vielen Menschen ohne jede Beschwerde: In einer Auswertung von 33 Studien hatten 37 Prozent der 20-Jährigen und 96 Prozent der 80-Jährigen Bandscheiben-Verschleiß im Bild. Was du verträgst, zeigt deshalb eher ein Funktionstest als das MRT allein. Taubheit, Lähmungen oder Probleme mit Blase oder Darm gehören sofort ärztlich abgeklärt. Hat dich ein Befund schon mal ausgebremst?\n\nBewegungshorizont in Grünberg: Wir machen Trainings- und Gesundheitswissen verständlich. Mehr über den Link in der Bio.\n\n#Bewegungshorizont #Rückenschmerzen #MRT #Grünberg #Mittelhessen\n\nWISSENSCHAFTLICHE QUELLEN\nBrinjikji W, Luetmer PH, Comstock B, et al. (2015). Systematic Literature Review of Imaging Features of Spinal Degeneration in Asymptomatic Populations. AJNR Am J Neuroradiol 36(4):811–816. https://doi.org/10.3174/ajnr.A4173",
+ "pruefung": "Quelle Buch 006 (Eintrag gelesen, Urteil übernommen; kein Buchtext übernommen). Brinjikji W et al., AJNR Am J Neuroradiol 2015;36(4):811–816 (PMC4464797): 33 Artikel, 3.110 beschwerdefreie Personen; Bandscheibendegeneration 37 % mit 20, 96 % mit 80 Jahren; Bulging 30 % → 84 %. Beobachtungsdaten (Prävalenz)."
+}

@@ -1,0 +1,33 @@
+{
+ "n": 51,
+ "cat": "Muskelaufbau",
+ "cover": "Nur 8 bis 12 Wiederholungen bauen Muskeln?",
+ "slides": [
+  [
+   "Kommt darauf an.",
+   "Muskeln wachsen über einen breiten Bereich an Gewichten und Wiederholungen, wenn die Sätze fordernd sind. 8 bis 12 ist praktisch, aber nicht magisch."
+  ],
+  [
+   "137 Auswertungen",
+   "Darin über 30.000 Menschen. Muskeln wuchsen mit Gewichten von 30 bis 100 Prozent der Maximalkraft ähnlich, wenn die Sätze anstrengend genug waren."
+  ],
+  [
+   "8 bis 12 ist praktisch.",
+   "Der Bereich verbindet gutes Gewicht, überschaubare Satzdauer und hohe Anstrengung. Als Standard funktioniert er deshalb oft gut."
+  ],
+  [
+   "Für Maximalkraft gilt anderes.",
+   "Wer möglichst stark werden will, profitiert von schwereren Gewichten ab etwa 80 Prozent. Muskelaufbau und Maximalkraft sind zwei Ziele."
+  ],
+  [
+   "Mach die Sätze fordernd.",
+   "Wähl das Gewicht so, dass die letzten Wiederholungen schwerfallen, ob bei 6, 12 oder 20. Zwei, drei Wiederholungen dürfen noch drin sein."
+  ]
+ ],
+ "var": "A",
+ "obs": false,
+ "src": "Currier et al. 2026, Medicine & Science in Sports & Exercise",
+ "scene_file": "scenes/51.py",
+ "caption": "NUR 8 BIS 12 WIEDERHOLUNGEN BAUEN MUSKELN?\n\nAcht bis zwölf Wiederholungen gelten seit Jahrzehnten als der Bereich für Muskelaufbau. Das American College of Sports Medicine hat 137 Übersichtsarbeiten mit über 30.000 Menschen ausgewertet: Muskeln wuchsen mit leichten wie mit schweren Gewichten ähnlich, solange die Sätze fordernd waren. Für maximale Kraft sind schwerere Gewichte aber im Vorteil. Mit wie vielen Wiederholungen trainierst du am liebsten?\n\nBewegungshorizont in Grünberg: betreutes Training, Prävention und verständliche Informationen. Mehr über den Link in der Bio.\n\n#Bewegungshorizont #Muskelaufbau #Krafttraining #Grünberg #Mittelhessen\n\nWISSENSCHAFTLICHE QUELLEN\nCurrier BS, D'Souza AC, Fiatarone Singh MA, Lowisz CV, Rawson ES, Schoenfeld BJ, Smith-Ryan AE, Steen JP, Thomas GA, Triplett NT, Washington TA, Werner TJ, Phillips SM (2026). American College of Sports Medicine Position Stand: Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews. Med Sci Sports Exerc 58(4):851–872. https://doi.org/10.1249/MSS.0000000000003897",
+ "pruefung": "Quelle Buch 062 (Eintrag gelesen, Urteil übernommen; kein Buchtext übernommen). Currier BS et al., Med Sci Sports Exerc 2026;58(4):851–872 (PMC12965823): 137 systematische Reviews, über 30.000 Teilnehmende; Hypertrophie unabhängig von Last zwischen 30 und 100 % 1RM; Kraftzuwachs mit ≥80 % 1RM, 2–3 Sätzen, ≥2 Einheiten/Woche; Training bis zum Versagen ohne konsistenten Zusatznutzen. 'Zwei, drei Wiederholungen Reserve' laut Eintrag 101/ACSM als praktikabler Bereich."
+}

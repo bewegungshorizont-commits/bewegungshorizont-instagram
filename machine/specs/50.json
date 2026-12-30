@@ -1,0 +1,33 @@
+{
+ "n": 50,
+ "cat": "Faszien",
+ "cover": "Faszienrolle: Löst sie Verklebungen?",
+ "slides": [
+  [
+   "Halbwahrheit.",
+   "Rollen kann Beweglichkeit und Erholungsgefühl verbessern. Dass dabei verklebte Faszien gelöst werden, ist nicht belegt."
+  ],
+  [
+   "25 Studien, 517 Sportler",
+   "In 13 von 20 Studien waren die Sportler nach dem Rollen beweglicher. Viele fühlten sich erholter, Kraft und Schnellkraft litten nicht."
+  ],
+  [
+   "Die Wirkung ist echt.",
+   "Mehr Beweglichkeit für eine Weile und ein besseres Erholungsgefühl sind messbar. Wer gern rollt, macht nichts falsch."
+  ],
+  [
+   "Die Erklärung hinkt.",
+   "Mehr Beweglichkeit ist kein Bild einer gelösten Faszie. Vermutlich spielen Druck, Nerven und Wahrnehmung zusammen."
+  ],
+  [
+   "Roll, wenn es dir hilft.",
+   "Nutze die Rolle vor dem Training, wenn du dich danach freier bewegst. Krafttraining und Bewegung ersetzt sie nicht."
+  ]
+ ],
+ "var": "A",
+ "obs": false,
+ "src": "Martínez-Aranda et al. 2024, Journal of Functional Morphology and Kinesiology; Behm & Wilke 2019, Sports Medicine",
+ "scene_file": "scenes/50.py",
+ "caption": "FASZIENROLLE: LÖST SIE VERKLEBUNGEN?\n\nAbends auf der Rolle, und es fühlt sich an, als würde sich etwas lösen. In einer Übersicht über 25 Studien mit 517 Sportlern waren viele danach tatsächlich beweglicher und fühlten sich erholter. Dass dabei verklebte Faszien aufgebrochen werden, ist aber nicht belegt. Die Rolle darf also helfen, nur aus anderen Gründen als gedacht. Rollst du lieber vor oder nach dem Training?\n\nBewegungshorizont in Grünberg: betreutes Training, Prävention und verständliche Informationen. Mehr über den Link in der Bio.\n\n#Bewegungshorizont #Faszienrolle #Beweglichkeit #Grünberg #Mittelhessen\n\nWISSENSCHAFTLICHE QUELLEN\nMartínez-Aranda LM, Sanz-Matesanz M, García-Mantilla ED, González-Fernández FT (2024). Effects of Self-Myofascial Release on Athletes' Physical Performance: A Systematic Review. J Funct Morphol Kinesiol 9(1):20. https://doi.org/10.3390/jfmk9010020\nBehm DG, Wilke J (2019). Do Self-Myofascial Release Devices Release Myofascia? Rolling Mechanisms: A Narrative Review. Sports Med. https://doi.org/10.1007/s40279-019-01149-y",
+ "pruefung": "Quelle Buch 060 (Eintrag gelesen, Urteil übernommen; kein Buchtext übernommen). Martínez-Aranda LM et al., J Funct Morphol Kinesiol 2024;9(1):20 (PMC10801590): 25 Studien, 517 Sportler (14–37 Jahre); 13 von 20 Studien mit signifikant mehr Beweglichkeit; Tendenz zu besserer wahrgenommener Erholung/weniger DOMS; keine negativen Effekte auf Kraft/Power. Behm & Wilke 2019 (Sports Med, DOI 10.1007/s40279-019-01149-y): Fundstelle bestätigt, Volltext nicht gelesen; Kernaussage laut Eintrag."
+}

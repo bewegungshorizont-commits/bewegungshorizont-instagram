@@ -1,0 +1,33 @@
+{
+ "n": 45,
+ "cat": "Kraft & Ausdauer",
+ "cover": "Ausdauer: Frisst sie deine Muskeln?",
+ "slides": [
+  [
+   "Halbwahrheit.",
+   "Kraft und Ausdauer lassen sich gut kombinieren. Nur sehr viel Ausdauer oder eine ungünstige Planung können einzelne Fortschritte bremsen."
+  ],
+  [
+   "144 Studien, 1.492 Menschen",
+   "Mit Kraft- plus Ausdauertraining wuchsen Muskeln und Kraft ähnlich wie mit Krafttraining allein. Die Ausdauer wurde zusätzlich besser."
+  ],
+  [
+   "Die Sorge hat einen Kern.",
+   "Sehr hohe Laufumfänge, zu wenig Essen oder knappe Erholung können Kraftzielen in die Quere kommen."
+  ],
+  [
+   "Kein Freibrief für Extreme.",
+   "Die Studien liefen meist um zehn Wochen, vor allem mit Freizeitsportlern. Für Leistungssport und Extremumfänge ist die Lage dünner."
+  ],
+  [
+   "Plane beides ein.",
+   "Kraft und Ausdauer gehören in denselben Wochenplan. Bei viel Ausdauer zählen genug Essen, Erholung und die Reihenfolge der Einheiten."
+  ]
+ ],
+ "var": "A",
+ "obs": false,
+ "src": "Held et al. 2026, Sports Medicine",
+ "scene_file": "scenes/45.py",
+ "caption": "AUSDAUER: FRISST SIE DEINE MUSKELN?\n\nWer Muskeln aufbauen will, hört oft: Finger weg vom Laufband. Eine große Übersicht über 144 Studien mit 1.492 gesunden Menschen fand aber: Mit Kraft- plus Ausdauertraining wuchsen Muskeln und Kraft ähnlich wie mit Krafttraining allein, die Ausdauer wurde zusätzlich besser. Bei sehr hohen Umfängen oder knappem Essen kann es trotzdem bremsen. Wie verteilst du Kraft und Ausdauer in deiner Woche?\n\nBewegungshorizont in Grünberg: betreutes Training, Prävention und verständliche Informationen. Mehr über den Link in der Bio.\n\n#Bewegungshorizont #Ausdauertraining #Krafttraining #Grünberg #Mittelhessen\n\nWISSENSCHAFTLICHE QUELLEN\nHeld S, Wolf L, Rappelt L, Bloch W, Donath L, Micke F, Geisler S, Isenmann E (2026). Maximizing Adaptations in Concurrent Training: An Umbrella Review of Meta-analyses. Sports Med. https://doi.org/10.1007/s40279-026-02401-y",
+ "pruefung": "Quelle Buch 074 (Eintrag gelesen, Urteil übernommen; kein Buchtext übernommen). Held S et al., Sports Med 2026, DOI 10.1007/s40279-026-02401-y (Volltext-PDF gelesen): Umbrella-Review, 17 Metaanalysen, 144 Primärstudien, 1.492 gesunde Teilnehmende. Kombi vs. Krafttraining allein: Kraft SMD 0,17, Hypertrophie −0,04, Power 0,21 (trivial), aerobe Kapazität 0,77 zugunsten Kombi. Mittlere Dauer ca. 10 Wochen, überwiegend untrainiert/Freizeit, hohe Heterogenität bei Kraft/Power. Band/Seiten nicht geprüft."
+}

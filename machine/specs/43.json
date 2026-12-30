@@ -1,0 +1,33 @@
+{
+ "n": 43,
+ "cat": "Muskelkrämpfe",
+ "cover": "Wadenkrampf: Fehlt dir Magnesium?",
+ "slides": [
+  [
+   "Halbwahrheit.",
+   "Ein echter Mangel gehört behandelt. Aber ein Krampf allein beweist keinen Mangel, und Magnesium verhindert Krämpfe nicht zuverlässig."
+  ],
+  [
+   "11 Studien, 735 Menschen",
+   "Bei Älteren mit nächtlichen Krämpfen half Magnesium nicht spürbar besser als ein Scheinpräparat. Zu Krämpfen beim Sport gab es keine Studie."
+  ],
+  [
+   "Ganz falsch ist es nicht.",
+   "Der Muskel braucht Magnesium wirklich. Und Störungen im Salz- und Wasserhaushalt können Krämpfe in manchen Situationen begünstigen."
+  ],
+  [
+   "Krampf ist nicht gleich Krampf.",
+   "Ein nächtlicher Wadenkrampf mit 70 ist etwas anderes als einer beim Marathon. Viele mögliche Ursachen, keine Pauschallösung."
+  ],
+  [
+   "Erst dehnen, dann fragen.",
+   "Im Krampf den Muskel sanft dehnen. Kommen Krämpfe oft wieder, ärztlich abklären: Medikamente, Erkrankungen und Belastung gehören auf den Prüfstand."
+  ]
+ ],
+ "var": "B",
+ "obs": false,
+ "src": "Garrison et al. 2020, Cochrane Database of Systematic Reviews; Miller et al. 2022, Journal of Athletic Training",
+ "scene_file": "scenes/43.py",
+ "caption": "WADENKRAMPF: FEHLT DIR MAGNESIUM?\n\nNachts zieht es plötzlich in der Wade, und am nächsten Tag liegt die Magnesiumtablette bereit. Ein Cochrane-Review mit 11 Studien und 735 Menschen fand aber: Bei Älteren mit nächtlichen Krämpfen half Magnesium nicht spürbar besser als ein Scheinpräparat, zu Krämpfen beim Sport gab es keine einzige Studie. Ein echter Mangel gehört trotzdem behandelt, nur zeigt ihn ein Krampf allein nicht an. Kommen Krämpfe oft wieder, lass das ärztlich abklären. Was hilft dir, wenn die Wade krampft?\n\nBewegungshorizont in Grünberg: Wir machen Trainings- und Gesundheitswissen verständlich. Mehr über den Link in der Bio.\n\n#Bewegungshorizont #Muskelkrampf #Magnesium #Grünberg #Mittelhessen\n\nWISSENSCHAFTLICHE QUELLEN\nGarrison SR, Korownyk CS, Kolber MR, Allan GM, Musini VM, Sekhon RK, Dugré N (2020). Magnesium for skeletal muscle cramps. Cochrane Database Syst Rev 9:CD009402. https://doi.org/10.1002/14651858.CD009402.pub3\nMiller KC, McDermott BP, Yeargin SW, Fiol A, Schwellnus MP (2022). An Evidence-Based Review of the Pathophysiology, Treatment, and Prevention of Exercise-Associated Muscle Cramps. J Athl Train 57(1):5–15. https://doi.org/10.4085/1062-6050-0696.20",
+ "pruefung": "Quelle Buch 023 (Eintrag gelesen, Urteil übernommen; kein Buchtext übernommen). Garrison SR et al., Cochrane 2020;9:CD009402 (PMC8094171): 11 RCTs, 735 Teilnehmende; idiopathische Krämpfe (meist Ältere): Krampfhäufigkeit −9,59 % (95%-KI −23,14 bis 3,97), Responder RR 1,04 (0,84–1,29), klinisch relevanter Nutzen unwahrscheinlich; Schwangerschaft widersprüchlich (sehr niedrige Sicherheit); keine RCTs zu belastungsassoziierten Krämpfen. Miller et al. 2022 (J Athl Train 57(1):5–15) als Quelle für Dehnen bei akutem Krampf; Fundstelle bestätigt, Volltext nicht gelesen."
+}
