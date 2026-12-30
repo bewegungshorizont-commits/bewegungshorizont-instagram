@@ -1,0 +1,33 @@
+{
+ "n": 59,
+ "cat": "Tape & Hilfsmittel",
+ "cover": "Kinesiotape: Stabilisiert es das Gelenk?",
+ "slides": [
+  [
+   "Halbwahrheit.",
+   "Tape kann Beschwerden kurzfristig lindern. Dass es Gelenke stabilisiert oder Muskeln aktiviert, zeigen die Studien nicht."
+  ],
+  [
+   "310 Studien, 15.812 Menschen",
+   "Aus 128 Übersichtsarbeiten: Schmerzen konnten direkt und kurz nach dem Kleben nachlassen, die Funktion direkt besser werden. Die Beweislage ist sehr unsicher."
+  ],
+  [
+   "Das Gefühl ist echt.",
+   "Zug auf der Haut gibt dem Körper Rückmeldung. Wer sich mit Tape sicherer fühlt oder weniger Schmerzen hat, bildet sich das nicht ein."
+  ],
+  [
+   "Kraft und Beweglichkeit? Kaum.",
+   "Für Muskelkraft, Beweglichkeit und längerfristige Effekte fand sich wenig bis nichts. Die Geschichte vom stabilisierten Gelenk tragen die Daten nicht."
+  ],
+  [
+   "Tape ja, aber als Extra.",
+   "Nutze Tape, wenn es dir eine Bewegung kurzfristig leichter macht. Training ersetzt es nicht. Juckt oder rötet sich die Haut: Tape entfernen."
+  ]
+ ],
+ "var": "B",
+ "obs": false,
+ "src": "Mo et al. 2026, BMJ Evidence-Based Medicine",
+ "scene_file": "scenes/59.py",
+ "caption": "KINESIOTAPE: STABILISIERT ES DAS GELENK?\n\nBunte Streifen am Knie, an der Schulter, am Nacken: Kinesiotape sieht nach Hightech aus. Eine große Übersicht über 310 Studien mit 15.812 Menschen fand, dass Tape Schmerzen kurzfristig lindern kann. Für Kraft, Beweglichkeit oder längerfristige Effekte zeigte sich kaum etwas, und die Beweislage gilt insgesamt als sehr unsicher. Tape darf also helfen, nur stabilisiert es das Gelenk nicht wie oft behauptet. Hast du schon mal mit Tape trainiert?\n\nBewegungshorizont in Grünberg: Wir machen Trainings- und Gesundheitswissen verständlich. Mehr über den Link in der Bio.\n\n#Bewegungshorizont #Kinesiotape #Physiotherapie #Grünberg #Mittelhessen\n\nWISSENSCHAFTLICHE QUELLEN\nMo Q, Deng Z, Zheng J, et al. (2026). Effectiveness and clinical relevance of kinesio taping in musculoskeletal disorders: an overview of systematic reviews and evidence mapping. BMJ Evidence-Based Medicine.",
+ "pruefung": "Quelle Buch 096 (Eintrag gelesen, Urteil übernommen; kein Buchtext übernommen). Mo Q et al., BMJ Evid Based Med 2026 (Pressemitteilung BMJ Group vom 31.03.2026 gelesen): 128 systematische Reviews (73 publiziert, 55 registriert), 310 RCTs, 15.812 Teilnehmende; Schmerz möglicherweise sofort und kurzfristig geringer, Funktion sofort besser; Kraft, Beweglichkeit und längerfristige Outcomes wenig bis kein Effekt (laut Eintrag); Evidenz insgesamt sehr unsicher. DOI, Band und Seiten nicht verifiziert; Originalarbeit nicht selbst gelesen."
+}

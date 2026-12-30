@@ -1,0 +1,33 @@
+{
+ "n": 61,
+ "cat": "Gleichgewicht",
+ "cover": "Macht Wackeln das Training besser?",
+ "slides": [
+  [
+   "Halbwahrheit.",
+   "Wackelige Unterlagen können das Gleichgewicht gezielt verbessern. Ob sie besser sind, hängt davon ab, wofür du trainierst."
+  ],
+  [
+   "62 Ältere, 12 Wochen",
+   "Auf wackeligem Untergrund verbesserte sich das Gleichgewicht bei Störungen stärker. Die Oberschenkelkraft stieg auf festem Boden schneller."
+  ],
+  [
+   "Ein echtes Werkzeug.",
+   "Wer sicherer auf den Beinen werden will, kann von Übungen auf Kissen oder Pads profitieren, am besten zusammen mit anderem Training."
+  ],
+  [
+   "Wackeln ist kein Gütesiegel.",
+   "Für schwere Gewichte und Schnellkraft bremst ein wackeliger Untergrund eher. Schwieriger heißt nicht automatisch besser."
+  ],
+  [
+   "Frag zuerst: wofür?",
+   "Für Kraft trainierst du auf festem Boden. Für Gleichgewicht darf es wackeln, gut gesichert und in kleinen Schritten."
+  ]
+ ],
+ "var": "A",
+ "obs": false,
+ "src": "Rizzato et al. 2024, European Review of Aging and Physical Activity",
+ "scene_file": "scenes/61.py",
+ "caption": "MACHT WACKELN DAS TRAINING BESSER?\n\nKniebeugen auf dem Wackelkissen sehen schwerer aus und fühlen sich nach Ganzkörpertraining an. In einer Studie mit 62 Menschen zwischen 65 und 85 verbesserte Training auf wackeligem Untergrund das Gleichgewicht stärker, die Oberschenkelkraft stieg dagegen auf festem Boden schneller. Wackeln ist also ein Werkzeug, kein Gütesiegel. Wofür trainierst du gerade: Kraft oder Gleichgewicht?\n\nBewegungshorizont in Grünberg: betreutes Training, Prävention und verständliche Informationen. Mehr über den Link in der Bio.\n\n#Bewegungshorizont #Gleichgewicht #Sturzprävention #Grünberg #Mittelhessen\n\nWISSENSCHAFTLICHE QUELLEN\nRizzato A, Bozzato M, Rotundo L, Zullo G, De Vito G, Paoli A, Marcolin G (2024). Multimodal training protocols on unstable rather than stable surfaces better improve dynamic balance ability in older adults. Eur Rev Aging Phys Act 21:19. https://doi.org/10.1186/s11556-024-00353-8",
+ "pruefung": "Quelle Buch 030 (Eintrag gelesen, Urteil übernommen; kein Buchtext übernommen). Rizzato A et al., Eur Rev Aging Phys Act 2024;21:19 (PMC11241999): einfach verblindete RCT (keine Metaanalyse, anders als im Eintrag beschrieben), 62 Ältere 65–85 Jahre randomisiert (57 beendet), 12 Wochen, 2x/Woche 45 min; dynamisches Gleichgewicht: instabil 4 von 5 Parametern verbessert, stabil 2 von 5; Quadrizepskraft instabil +17,3 %, stabil +22,3 % (stabil schon nach 6 Wochen signifikant). Yin et al. 2025 (14 RCTs, 450 Athleten) laut Eintrag, nicht selbst geprüft."
+}

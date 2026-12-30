@@ -1,0 +1,33 @@
+{
+ "n": 55,
+ "cat": "Frauen & Krafttraining",
+ "cover": "Werden Frauen vom Krafttraining massig?",
+ "slides": [
+  [
+   "Halbwahrheit.",
+   "Frauen bauen durch Krafttraining spürbar Muskeln auf. Ob jemand dadurch massig aussieht, ist eine andere Frage: Da spielen Startpunkt, Trainingsmenge und Gene mit."
+  ],
+  [
+   "29 Studien ausgewertet",
+   "Gemessen am Ausgangswert wuchsen die Muskeln bei Frauen und Männern ähnlich stark. In absoluten Zahlen legten Männer etwas mehr zu."
+  ],
+  [
+   "Muskeln wachsen wirklich.",
+   "Gezieltes Training baut auch bei Frauen sichtbar Muskeln auf. Das ist kein Unfall, sondern oft genau das Ziel."
+  ],
+  [
+   "„Massig“ misst keine Studie.",
+   "Muskelzuwachs lässt sich messen. Ob jemand massig wirkt, ist eine Frage von Geschmack und Wahrnehmung, nicht von Physiologie."
+  ],
+  [
+   "Trainier nach denselben Regeln.",
+   "Steigere Gewicht und Wiederholungen wie alle anderen auch. Halte die Gewichte nicht aus Sorge vor zu viel Muskeln absichtlich niedrig."
+  ]
+ ],
+ "var": "A",
+ "obs": false,
+ "src": "Refalo et al. 2025, PeerJ",
+ "scene_file": "scenes/55.py",
+ "caption": "WERDEN FRAUEN VOM KRAFTTRAINING MASSIG?\n\nBloß keine schweren Gewichte, sonst wird man massig: Das hören viele Frauen im Studio. Eine Auswertung von 29 Studien zeigt: Gemessen am Ausgangswert wuchsen die Muskeln bei Frauen ähnlich stark wie bei Männern, in absoluten Zahlen legten Männer etwas mehr zu. Muskeln aufbauen heißt aber nicht automatisch, massig auszusehen. Wovor hattest du beim Krafttraining am meisten Respekt?\n\nBewegungshorizont in Grünberg: betreutes Training, Prävention und verständliche Informationen. Mehr über den Link in der Bio.\n\n#Bewegungshorizont #Krafttraining #FrauenTrainieren #Grünberg #Mittelhessen\n\nWISSENSCHAFTLICHE QUELLEN\nRefalo MC, Nuckols G, Galpin AJ, Gallagher IJ, Hamilton DL, Fyfe JJ (2025). Sex differences in absolute and relative changes in muscle size following resistance training in healthy adults: a systematic review with Bayesian meta-analysis. PeerJ 13:e19042. https://doi.org/10.7717/peerj.19042",
+ "pruefung": "Quelle Buch 080 (Eintrag gelesen, Urteil übernommen; kein Buchtext übernommen). Refalo MC et al., PeerJ 2025;13:e19042 (PMC11869894): 29 Studien in der Analyse; absolute Zunahme der Muskelgröße leicht zugunsten der Männer (SMD 0,19; 95%-HDI 0,11–0,28), relative Zunahme ähnlich (0,69 %; −1,50 bis 2,88 %). Isenmann et al. 2026 (126 Studien, 4.019 Frauen) laut Eintrag, nicht selbst geprüft, deshalb nicht verwendet."
+}

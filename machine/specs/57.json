@@ -1,0 +1,33 @@
+{
+ "n": 57,
+ "cat": "Fettstoffwechsel",
+ "cover": "Nüchtern trainieren, mehr Fett verlieren?",
+ "slides": [
+  [
+   "Halbwahrheit.",
+   "Nüchtern verbrennst du während der Einheit mehr Fett. Dass du dadurch auf Dauer mehr Körperfett verlierst, ist nicht sicher belegt."
+  ],
+  [
+   "27 Studien, 273 Menschen",
+   "Beim Ausdauertraining ohne Frühstück verbrannte der Körper während der Einheit mehr Fett als nach einer Mahlzeit. Gemessen wurde nur das Training selbst."
+  ],
+  [
+   "Der Effekt ist echt.",
+   "Mehr Fettverbrennung beim Nüchterntraining ist messbar. Wer morgens gern ohne Frühstück trainiert und das gut verträgt, macht nichts falsch."
+  ],
+  [
+   "Eine Stunde ist nicht der Tag.",
+   "Was beim Training mehr an Fett verbrennt, gleicht der Körper im Lauf des Tages teils wieder aus. Für dein Körperfett zählen Essen, Bewegung und Dranbleiben."
+  ],
+  [
+   "Trainier, wann es dir passt.",
+   "Nüchtern oder nach dem Frühstück: Wähl, was du gut verträgst. Bei Diabetes oder Neigung zu Unterzucker vorher ärztlich abklären."
+  ]
+ ],
+ "var": "A",
+ "obs": false,
+ "src": "Vieira et al. 2016, British Journal of Nutrition",
+ "scene_file": "scenes/57.py",
+ "caption": "NÜCHTERN TRAINIEREN, MEHR FETT VERLIEREN?\n\nMorgens vor dem Frühstück laufen, damit es direkt an die Fettreserven geht: Der Gedanke ist beliebt. Eine Auswertung von 27 Studien zeigt tatsächlich, dass der Körper beim nüchternen Ausdauertraining mehr Fett verbrennt. Gemessen wurde aber nur während der Einheit, über den Tag gleicht der Körper vieles wieder aus. Für dein Körperfett zählt deshalb mehr, was du über Wochen isst und wie du dich bewegst. Trainierst du lieber vor oder nach dem Frühstück?\n\nBewegungshorizont in Grünberg: betreutes Training, Prävention und verständliche Informationen. Mehr über den Link in der Bio.\n\n#Bewegungshorizont #Fettverbrennung #Ausdauertraining #Grünberg #Mittelhessen\n\nWISSENSCHAFTLICHE QUELLEN\nVieira AF, et al. (2016). Effects of aerobic exercise performed in fasted v. fed state on fat and carbohydrate metabolism in adults: a systematic review and meta-analysis. Br J Nutr 116(7):1153–1164. https://doi.org/10.1017/S0007114516003160",
+ "pruefung": "Quelle Buch 021 (Eintrag gelesen, Urteil übernommen; kein Buchtext übernommen). Vieira AF et al., Br J Nutr 2016;116(7):1153–1164 (Abstract gelesen): 27 Studien, 273 Teilnehmende; Fettoxidation während aerober Belastung nüchtern höher (−3,08 g; 95%-KI −5,38 bis −0,79 zugunsten nüchtern); Glukose und Insulin nach Mahlzeit höher. Keine Aussage zu 24-h-Fettoxidation oder Langzeit-Fettverlust; Urteil 'langfristig nicht robust belegt' laut Eintrag. Vieira et al. 2025 (Krafttraining, 4 Studien) nicht selbst geprüft, deshalb nicht verwendet. Ko-Autoren 2016 nicht verifiziert, daher 'et al.'."
+}

@@ -1,0 +1,33 @@
+{
+ "n": 60,
+ "cat": "Ausdauer im Alter",
+ "cover": "HIIT ab 65: Zu gefährlich?",
+ "slides": [
+  [
+   "Halbwahrheit.",
+   "Alter allein spricht nicht gegen HIIT, also kurze, harte Belastungen mit Pausen. Ob es passt, entscheiden Gesundheit, Dosierung und Betreuung."
+  ],
+  [
+   "69 Studien, 3.243 Menschen",
+   "Alle Gruppen im Schnitt 65 oder älter. Wo darüber berichtet wurde, vertrugen die meisten das Intervalltraining gut und blieben dabei."
+  ],
+  [
+   "Die Sorge ist berechtigt.",
+   "Atemnot und hoher Puls können Warnzeichen sein. Wer krank ist, Medikamente nimmt oder unsicher ist, lässt sich vorher untersuchen."
+  ],
+  [
+   "Ausgewählt und betreut.",
+   "Die Studien liefen meist mit ausgewählten, betreuten Menschen. Bei Herzkranken gab es vereinzelt Herzbeschwerden. Das gilt nicht automatisch für alle."
+  ],
+  [
+   "Starte mit kurzen Intervallen.",
+   "Leg die Intensität nach deinem Zustand fest und steigere langsam. Brustschmerz, Schwindel oder ungewohnte Atemnot: sofort aufhören, im Notfall 112."
+  ]
+ ],
+ "var": "A",
+ "obs": false,
+ "src": "Marriott et al. 2021, Sports Medicine – Open",
+ "scene_file": "scenes/60.py",
+ "caption": "HIIT AB 65: ZU GEFÄHRLICH?\n\nAb 65 lieber gemütlich walken, alles andere ist zu riskant? Eine Übersicht über 69 Studien mit Menschen ab 65 fand: Intervalltraining mit kurzen, harten Abschnitten wurde meist gut vertragen. Die Studien liefen aber mit ausgewählten, oft betreuten Teilnehmenden, und bei Herzkranken gab es vereinzelt Beschwerden. Wer Vorerkrankungen hat, klärt das vorher ärztlich ab. Wie hart darf es bei dir werden?\n\nBewegungshorizont in Grünberg: betreutes Training, Prävention und verständliche Informationen. Mehr über den Link in der Bio.\n\n#Bewegungshorizont #Intervalltraining #FitImAlter #Grünberg #Mittelhessen\n\nWISSENSCHAFTLICHE QUELLEN\nMarriott CFS, Petrella AFM, Marriott ECS, Boa Sorte Silva NC, Petrella RJ (2021). High-Intensity Interval Training in Older Adults: a Scoping Review. Sports Med Open 7:49. https://doi.org/10.1186/s40798-021-00344-4",
+ "pruefung": "Quelle Buch 071 (Eintrag gelesen, Urteil übernommen; kein Buchtext übernommen). Marriott CFS et al., Sports Med Open 2021;7:49 (PMC8289951): Scoping Review, 69 Studien, 3.243 Teilnehmende, mittleres Alter ≥ 65; HIIT, wo berichtet, überwiegend gut vertragen, Adhärenz oft hoch (z. B. 88–99 %); vereinzelt kardiale Ereignisse bei Herzpatienten (z. B. Ischämie mit leichter Angina in einer Studie, mehr kardiovaskuläre AEs in Ellingsen 2017, n.s.). Poon et al. 2024 und Oliveira et al. 2024 laut Eintrag, nicht selbst geprüft."
+}

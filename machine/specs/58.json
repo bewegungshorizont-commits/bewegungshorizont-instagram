@@ -1,0 +1,33 @@
+{
+ "n": 58,
+ "cat": "Dehnen & Verletzungen",
+ "cover": "Schützt Dehnen vor Verletzungen?",
+ "slides": [
+  [
+   "Kommt darauf an.",
+   "Dehnen allein ist kein verlässlicher Schutz vor Verletzungen. Für Muskelverletzungen gibt es aber Hinweise, dass regelmäßiges Dehnen helfen kann."
+  ],
+  [
+   "25 Studien, 26.610 Menschen",
+   "Dehnen senkte das Verletzungsrisiko insgesamt nicht messbar. Krafttraining senkte es auf etwa ein Drittel."
+  ],
+  [
+   "Ein Signal gibt es.",
+   "Für Muskelzerrungen deuten einige Studien auf weniger Verletzungen mit Dehnprogrammen hin. Für Sehnen zeigte sich das nicht."
+  ],
+  [
+   "Programm ist nicht Ritual.",
+   "Ein Dehnprogramm über Wochen ist etwas anderes als 30 Sekunden Dehnen kurz vor dem Spiel. Das eine lässt sich nicht aufs andere übertragen."
+  ],
+  [
+   "Wärm dich passend auf.",
+   "Dehn dich, wenn dein Sport die Beweglichkeit braucht. Aber Dehnen ersetzt weder Krafttraining noch ein gutes Aufwärmen."
+  ]
+ ],
+ "var": "A",
+ "obs": false,
+ "src": "Lauersen et al. 2014, British Journal of Sports Medicine; Afonso et al. 2024, Sports Medicine",
+ "scene_file": "scenes/58.py",
+ "caption": "SCHÜTZT DEHNEN VOR VERLETZUNGEN?\n\nVor dem Spiel noch schnell die Waden dehnen, dann kann nichts passieren? Eine große Auswertung von 25 Studien mit 26.610 Menschen fand für Dehnen insgesamt keinen messbaren Schutz, Krafttraining senkte das Verletzungsrisiko dagegen auf etwa ein Drittel. Für Muskelzerrungen gibt es allerdings Hinweise, dass regelmäßige Dehnprogramme helfen können. Dehnen ist also kein Unsinn, nur kein Rundumschutz. Was gehört bei dir zum Aufwärmen?\n\nBewegungshorizont in Grünberg: betreutes Training, Prävention und verständliche Informationen. Mehr über den Link in der Bio.\n\n#Bewegungshorizont #Dehnen #Verletzungsprävention #Grünberg #Mittelhessen\n\nWISSENSCHAFTLICHE QUELLEN\nLauersen JB, Bertelsen DM, Andersen LB (2014). The effectiveness of exercise interventions to prevent sports injuries: a systematic review and meta-analysis of randomised controlled trials. Br J Sports Med 48(11):871–877. https://doi.org/10.1136/bjsports-2013-092538\nAfonso J, Andrade R, Rocha-Rodrigues S, et al. (2024). What We Do Not Know About Stretching in Healthy Athletes: A Scoping Review with Evidence Gap Map from 300 Trials. Sports Med 54(6):1517–1551. https://doi.org/10.1007/s40279-024-02002-7",
+ "pruefung": "Quelle Buch 055 (Eintrag gelesen, Urteil übernommen; kein Buchtext übernommen). Lauersen JB et al., Br J Sports Med 2014;48(11):871–877 (Abstract gelesen): 25 RCTs, 26.610 Teilnehmende, 3.464 Verletzungen; Dehnen RR 0,963 (0,846–1,095), Krafttraining RR 0,315 (0,207–0,480), Propriozeption 0,550, kombiniert 0,655. Afonso J et al., Sports Med 2024;54(6):1517–1551 (PMC11239752): 300 Trials, nur 5 mit Verletzungs-Outcomes, keiner mit präventivem Nutzen; große Evidenzlücken. Signal für Muskelverletzungen laut Eintrag (Takeuchi et al. 2024, OR 0,37); diese Arbeit konnte ich nicht auffinden, deshalb ohne Zahl und nicht zitiert. Gleichgerichtet: Takeuchi K 2024, J Phys Ther Fundamentals 27(1):47–51 (Abstract: weniger Muskel-, nicht weniger Sehnenverletzungen)."
+}

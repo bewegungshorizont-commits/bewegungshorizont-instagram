@@ -1,0 +1,33 @@
+{
+ "n": 52,
+ "cat": "Knochen & Osteoporose",
+ "cover": "Osteoporose: Ist schweres Heben verboten?",
+ "slides": [
+  [
+   "Kommt darauf an.",
+   "Knochen brauchen Belastung. Wie schwer du trainieren kannst, hängt aber von früheren Brüchen, deiner Wirbelsäule, dem Sturzrisiko und guter Anleitung ab."
+  ],
+  [
+   "101 Frauen, 8 Monate",
+   "Frauen um 65 mit niedriger Knochendichte trainierten schwer und betreut. Die Knochendichte im unteren Rücken stieg um 2,9 Prozent, mit leichtem Heimprogramm sank sie."
+  ],
+  [
+   "Die Vorsicht hat ihren Grund.",
+   "Wer schon Wirbelbrüche hatte, mehrere Brüche nach kleinen Stürzen oder oft stürzt, braucht eine andere Übungsauswahl."
+  ],
+  [
+   "Die Studie ist kein Freibrief.",
+   "Die Frauen wurden ausgewählt und eng betreut. Das zeigt, was möglich ist, aber nicht, dass schweres Heben für alle mit Osteoporose sicher ist."
+  ],
+  [
+   "Schwer heißt: für dich schwer.",
+   "Lass dein Training mit Anleitung planen und steigere es Schritt für Schritt. Plötzlicher Rückenschmerz nach einem Ruck oder Sturz: ärztlich abklären."
+  ]
+ ],
+ "var": "B",
+ "obs": false,
+ "src": "Watson et al. 2018, Journal of Bone and Mineral Research",
+ "scene_file": "scenes/52.py",
+ "caption": "OSTEOPOROSE: IST SCHWERES HEBEN VERBOTEN?\n\nDie Diagnose Osteoporose steht, und ab jetzt soll man nichts Schweres mehr heben. Dabei brauchen Knochen Belastung, um stabil zu bleiben. In einer Studie mit 101 Frauen um die 65 stieg die Knochendichte im unteren Rücken nach acht Monaten schwerem, betreutem Krafttraining um 2,9 Prozent, mit leichtem Heimprogramm sank sie. Wer schon Wirbelbrüche hatte oder oft stürzt, braucht aber einen eigenen Plan, abgestimmt mit Arzt oder Ärztin. Welche Frage hast du zum Training mit Osteoporose?\n\nBewegungshorizont in Grünberg: Wir machen Trainings- und Gesundheitswissen verständlich. Mehr über den Link in der Bio.\n\n#Bewegungshorizont #Osteoporose #Knochengesundheit #Grünberg #Mittelhessen\n\nWISSENSCHAFTLICHE QUELLEN\nWatson SL, Weeks BK, Weis LJ, Harding AT, Horan SA, Beck BR (2018). High-Intensity Resistance and Impact Training Improves Bone Mineral Density and Physical Function in Postmenopausal Women With Osteopenia and Osteoporosis: The LIFTMOR Randomized Controlled Trial. J Bone Miner Res 33(2):211–220. https://doi.org/10.1002/jbmr.3284",
+ "pruefung": "Quelle Buch 018 (Eintrag gelesen, Urteil übernommen; kein Buchtext übernommen). Watson SL et al., J Bone Miner Res 2018;33(2):211–220 (LIFTMOR, Abstract gelesen): RCT, 101 postmenopausale Frauen mit niedriger Knochenmasse, 65 ± 5 Jahre; 8 Monate, 2x/Woche 30 min betreut, 5x5 >85 % 1RM plus Impact vs. leichtes Heimprogramm; LWS-BMD +2,9 % vs. −1,2 % (p < 0,001), Schenkelhals +0,3 % vs. −1,9 %; Funktion besser; ein unerwünschtes Ereignis (leichter Rückenkrampf). Positionspapier Bae 2023 (50 RCTs) laut Eintrag, nicht selbst geprüft, deshalb nicht zitiert."
+}

@@ -1,0 +1,33 @@
+{
+ "n": 53,
+ "cat": "Fitnessuhr",
+ "cover": "Weiß deine Uhr, was du verbrennst?",
+ "slides": [
+  [
+   "Irrtum.",
+   "Die Uhr misst keine Kalorien, sie schätzt sie aus Puls, Bewegung und deinen Angaben. Je nach Gerät, Sport und Person kann die Zahl weit danebenliegen."
+  ],
+  [
+   "Bis zu 21 Prozent daneben",
+   "So weit lagen Uhren und Tracker beim Kalorienverbrauch im Schnitt daneben, je nach Studie zu niedrig oder zu hoch. Puls und Schritte trafen sie genauer."
+  ],
+  [
+   "Für Trends taugt sie.",
+   "Mit demselben Gerät unter ähnlichen Bedingungen siehst du gut, ob du dich mehr oder weniger bewegst als in der Woche davor."
+  ],
+  [
+   "Kein Taschenrechner fürs Essen.",
+   "Wer die Zahl vom Handgelenk direkt wieder aufisst, rechnet mit einer Schätzung, als wäre sie gemessen."
+  ],
+  [
+   "Lies sie als Schätzung.",
+   "Nutze die Uhr für den Verlauf, nicht für die genaue Zahl. Und stimm dein Essen nicht auf die Kalorie genau auf die Anzeige ab."
+  ]
+ ],
+ "var": "A",
+ "obs": false,
+ "src": "Doherty et al. 2024, Sports Medicine",
+ "scene_file": "scenes/53.py",
+ "caption": "WEISS DEINE UHR, WAS DU VERBRENNST?\n\nNach der Runde zeigt die Uhr 512 Kilokalorien, und das Stück Kuchen scheint verdient. Nur misst die Uhr keine Kalorien, sie schätzt sie aus Puls, Bewegung und deinen Angaben. Eine Auswertung von 24 Übersichtsarbeiten fand beim Kalorienverbrauch Abweichungen von im Schnitt bis zu 21 Prozent, Puls und Schritte erfassten die Geräte genauer. Für den Verlauf über Wochen ist die Uhr trotzdem nützlich. Worauf schaust du nach dem Training zuerst?\n\nBewegungshorizont in Grünberg: betreutes Training, Prävention und verständliche Informationen. Mehr über den Link in der Bio.\n\n#Bewegungshorizont #Fitnessuhr #Kalorien #Grünberg #Mittelhessen\n\nWISSENSCHAFTLICHE QUELLEN\nDoherty C, Baldwin M, Keogh A, Caulfield B, Argent R (2024). Keeping Pace with Wearables: A Living Umbrella Review of Systematic Reviews Evaluating the Accuracy of Consumer Wearable Technologies in Health Measurement. Sports Med 54(11):2907–2926. https://doi.org/10.1007/s40279-024-02077-2",
+ "pruefung": "Quelle Buch 076 (Eintrag gelesen, Urteil übernommen; kein Buchtext übernommen). Doherty C et al., Sports Med 2024;54(11):2907–2926 (PMC11560992): Umbrella-Review, 24 systematische Reviews; Energieverbrauch: mittlerer Bias etwa −3 %, Spanne der Fehler −21,27 % bis +14,76 %; Herzfrequenz Bias ± 3 %; Schritte MAPE −9 bis 12 %. 'Bis zu 21 Prozent' = untere Grenze dieser Spanne (Mittelwerte je Review), Einzelmessungen können stärker abweichen."
+}

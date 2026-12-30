@@ -1,0 +1,33 @@
+{
+ "n": 54,
+ "cat": "Laufen & Gelenke",
+ "cover": "Ruiniert Laufen die Knie?",
+ "slides": [
+  [
+   "Halbwahrheit.",
+   "Freizeitlaufen geht in Studien nicht mit mehr Kniearthrose einher. Wie viel dein Knie verträgt, hängt aber von Vorgeschichte und Steigerung ab."
+  ],
+  [
+   "9 Studien, 12.273 Menschen",
+   "Läufer hatten nicht häufiger Kniearthrose als Nichtläufer, auch nicht bei mehr als 48 Kilometern pro Woche. Es waren Beobachtungsstudien mit Schwächen."
+  ],
+  [
+   "Die Dosis zählt.",
+   "Alte Knieverletzungen, plötzliche Sprünge im Umfang oder ein Wiedereinstieg nach langer Pause können das Knie überfordern."
+  ],
+  [
+   "Kein Freibrief.",
+   "Kein Arthrose-Anstieg heißt nicht, dass Laufen schützt oder jede Menge für jedes Knie passt. Die Daten zeigen Zusammenhänge, keine Garantie."
+  ],
+  [
+   "Steigere in kleinen Schritten.",
+   "Erhöhe Strecke und Tempo nach und nach. Schmerz nach dem Laufen ist nicht automatisch ein Knorpelschaden. Schwillt das Knie an: abklären lassen."
+  ]
+ ],
+ "var": "A",
+ "obs": true,
+ "src": "Burfield et al. 2023, Physical Therapy in Sport",
+ "scene_file": "scenes/54.py",
+ "caption": "RUINIERT LAUFEN DIE KNIE?\n\nWer läuft, hört oft: Pass auf deine Knie auf, irgendwann ist der Knorpel weg. Eine Auswertung von 9 Studien mit 12.273 Menschen fand bei Läufern aber nicht häufiger Kniearthrose als bei Nichtläufern, auch nicht bei hohen Wochenumfängen. Das sind Beobachtungsdaten, und alte Verletzungen oder zu schnelle Steigerungen können das Knie trotzdem überfordern. Was steigerst du gerade: Strecke oder Tempo?\n\nBewegungshorizont in Grünberg: betreutes Training, Prävention und verständliche Informationen. Mehr über den Link in der Bio.\n\n#Bewegungshorizont #Laufen #Kniegesundheit #Grünberg #Mittelhessen\n\nWISSENSCHAFTLICHE QUELLEN\nBurfield M, Sayers M, Buhmann R (2023). The association between running volume and knee osteoarthritis prevalence: A systematic review and meta-analysis. Phys Ther Sport 61:1–10. https://doi.org/10.1016/j.ptsp.2023.02.003",
+ "pruefung": "Quelle Buch 004 (Eintrag gelesen, Urteil übernommen; kein Buchtext übernommen). Burfield M et al., Phys Ther Sport 2023;61:1–10 (Abstract über USC-Repositorium gelesen): 9 Fall-Kontroll-Studien, 12.273 Teilnehmende, davon 1.272 Läufer; Kniearthrose-Prävalenz Läufer vs. Kontrollen OR 0,97 (0,56–1,68); 8–32,1 km/Woche OR 1,17; 32,2–48 km OR 1,04; >48 km OR 0,62 (0,35–1,10), alle nicht signifikant; überwiegend hohes Verzerrungsrisiko. Beobachtungsdaten. Voinier & White 2024 laut Eintrag, nicht selbst geprüft."
+}

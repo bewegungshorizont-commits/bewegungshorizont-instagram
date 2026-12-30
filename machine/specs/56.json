@@ -1,0 +1,33 @@
+{
+ "n": 56,
+ "cat": "Rücken & Rumpf",
+ "cover": "Schwacher Core, kaputter Rücken?",
+ "slides": [
+  [
+   "Halbwahrheit.",
+   "Rumpftraining kann Rückenschmerzen lindern. Das heißt aber nicht, dass ein schwacher Rumpf sie ausgelöst hat."
+  ],
+  [
+   "57 Studien, 7.705 Menschen",
+   "Bei anhaltenden Kreuzschmerzen ohne klare Ursache linderten Pilates, Rumpfkraft- und Stabilitätstraining den Schmerz und verbesserten die Funktion im Alltag."
+  ],
+  [
+   "Rumpfkraft zählt.",
+   "Heben, Tragen und Drehen brauchen einen kräftigen Rumpf. Ihn zu trainieren ist sinnvoll, für den Rücken und für den Alltag."
+  ],
+  [
+   "Wirkung ist kein Beweis.",
+   "Dass Training hilft, zeigt nicht die Ursache. Rückenschmerz hat viele Seiten, und kein Test findet „den schwachen Core“ als alleinigen Grund."
+  ],
+  [
+   "Trainier, was du brauchst.",
+   "Übe Tragen, Heben und Drehen mit steigender Last. Taubheit, Lähmungen oder Probleme mit Blase oder Darm: sofort ärztlich abklären."
+  ]
+ ],
+ "var": "B",
+ "obs": false,
+ "src": "Guo et al. 2025, Frontiers in Physiology; WHO 2023",
+ "scene_file": "scenes/56.py",
+ "caption": "SCHWACHER CORE, KAPUTTER RÜCKEN?\n\n„Dein Core ist zu schwach“, heißt es schnell, wenn der Rücken zwickt. Eine Auswertung von 57 Studien mit 7.705 Menschen zeigt: Rumpftraining wie Pilates oder Kraftübungen kann anhaltende Kreuzschmerzen lindern. Das beweist aber nicht, dass ein schwacher Rumpf die Ursache war, Rückenschmerz hat meist mehrere Seiten. Bei Taubheit, Lähmungen oder Problemen mit Blase oder Darm gilt: sofort ärztlich abklären. Welche Übung tut deinem Rücken gut?\n\nBewegungshorizont in Grünberg: Wir machen Trainings- und Gesundheitswissen verständlich. Mehr über den Link in der Bio.\n\n#Bewegungshorizont #Rückenschmerzen #Rumpftraining #Grünberg #Mittelhessen\n\nWISSENSCHAFTLICHE QUELLEN\nGuo XB, Lan Q, Ding J, Tang L, Yang M (2025). Effects of different types of core training on pain and functional status in patients with chronic nonspecific low back pain: a systematic review and meta-analysis. Front Physiol 16:1672010. https://doi.org/10.3389/fphys.2025.1672010\nWorld Health Organization (2023). WHO guideline for non-surgical management of chronic primary low back pain in adults in primary and community care settings. Geneva: WHO.",
+ "pruefung": "Quelle Buch 044 (Eintrag gelesen, Urteil übernommen; kein Buchtext übernommen). Guo XB et al., Front Physiol 2025;16:1672010 (PMC12571568): 57 RCTs, 7.705 Teilnehmende mit chronischem unspezifischem Kreuzschmerz; Schmerz SMD 0,70 (0,58–0,82), Pilates 0,75, Core-Kraft 0,68, Core-Stabilität 0,53 (Unterschied n.s.); Funktion Core-Kraft 0,76, Stabilität 0,52, Pilates 0,71 (sehr breites KI). WHO-Leitlinie 2023 laut Eintrag, Inhalt nicht selbst gelesen. Warnzeichen ergänzt (medizinisches Thema)."
+}
