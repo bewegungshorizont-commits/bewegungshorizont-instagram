@@ -1,0 +1,33 @@
+{
+ "n": 62,
+ "cat": "GLP-1 & Muskeln",
+ "cover": "Abnehmspritze: Gehen die Muskeln mit?",
+ "slides": [
+  [
+   "Zum Teil, ja.",
+   "In Studien stammte rund ein Drittel des verlorenen Gewichts aus fettfreier Masse, dazu gehören Muskeln. Krafttraining kann einen Teil davon halten."
+  ],
+  [
+   "120 Menschen, 40 Wochen",
+   "Alle 50 bis 70 Jahre alt, alle mit Abnehmspritze, alle nahmen rund 22 kg ab. Mit Krafttraining dreimal pro Woche gingen 3,6 statt 4,7 kg fettfreie Masse verloren."
+  ],
+  [
+   "Stärker statt schwächer.",
+   "Mit Training wurden die Teilnehmenden um 11 bis 18 Prozent stärker, ohne Training um bis zu 9 Prozent schwächer. Fett verloren beide Gruppen gleich viel."
+  ],
+  [
+   "Nicht alles davon ist Muskel.",
+   "Gemessen wurde alles außer Fett und Knochen, also auch Wasser und Organe. Ob der Vorteil über Jahre bleibt und auch für Jüngere gilt, ist noch offen."
+  ],
+  [
+   "Halte deine Muskulatur.",
+   "Trainier während der Behandlung regelmäßig Kraft, mit Anleitung und steigender Last, und iss genug Eiweiß. Die Spritze selbst gehört in ärztliche Begleitung."
+  ]
+ ],
+ "var": "B",
+ "obs": false,
+ "src": "Green et al. 2026, Nature Medicine; Beavers et al. 2025, Obesity",
+ "scene_file": "scenes/62.py",
+ "caption": "ABNEHMSPRITZE: GEHEN DIE MUSKELN MIT?\n\nMit der Abnehmspritze purzeln die Kilos, aber nicht nur Fett: In Studien stammte rund ein Drittel des verlorenen Gewichts aus fettfreier Masse, und dazu gehören auch Muskeln. In einer neuen Studie mit 120 Menschen zwischen 50 und 70 nahmen alle rund 22 kg ab. Wer dreimal pro Woche Krafttraining machte, verlor etwa ein Viertel weniger fettfreie Masse und wurde stärker statt schwächer. Die Behandlung gehört in ärztliche Hand, das Training kannst du selbst beisteuern. Trainierst du schon Kraft?\n\nBewegungshorizont in Grünberg: Wir machen Trainings- und Gesundheitswissen verständlich. Mehr über den Link in der Bio.\n\n#Bewegungshorizont #Abnehmspritze #Krafttraining #Grünberg #Mittelhessen\n\nWISSENSCHAFTLICHE QUELLEN\nGreen DJ, Haynes A, Underwood DR, et al. (2026). Resistance exercise to attenuate lean mass loss during tirzepatide therapy for obesity: a randomized controlled trial. Nat Med. https://doi.org/10.1038/s41591-026-04752-5\nBeavers KM, Cortes TM, Foy CM, Dinkla L, Reyes San Martin F, Ard JD, Serra MC, Beavers DP (2025). GLP1Ra-based therapies and DXA-acquired musculoskeletal health outcomes: a focused meta-analysis of placebo-controlled trials. Obesity 33(2):225–237. https://doi.org/10.1002/oby.24172",
+ "pruefung": "Thema von Ste (GLP-1, Muskelerhalt). Green DJ et al., Nat Med 2026, DOI 10.1038/s41591-026-04752-5 (T-REx): RCT, 120 inaktive Erwachsene 50–70 Jahre, je zur Hälfte Männer und postmenopausale Frauen, ohne Diabetes; Tirzepatid 2,5 bis max. 15 mg/Woche; 40 Wochen; 3x/Woche 1 h betreutes, progressives Krafttraining vs. Tirzepatid allein. Gewicht beide ca. −22 kg, Fett −18,0 vs. −17,2 kg; fettfreie Weichteilmasse (DXA) −3,6 vs. −4,7 kg (ca. 23–25 % weniger Verlust); Kraft Training +10,7 % Bankdrücken, +15,7 % Latzug, +17,5 % Kniestreckung vs. ohne Training −8,4 %, −6,5 %, −9 %; kein Zusatznutzen bei Blutdruck/Stoffwechsel. Geprüft über Pressemitteilung (ScienceDaily), Healio und News-Medical, die übereinstimmen; Originalartikel nicht selbst gelesen, Band/Seiten offen. Beavers KM et al., Obesity 2025;33(2):225–237 (PMC11774015): 9 placebokontrollierte RCTs, 659 Teilnehmende; fettfreie Masse 30,8 % des verlorenen Gewichts unter GLP-1-basierter Therapie (DXA; fettfreie Masse ist nicht nur Muskel). Keine Medikamentenempfehlung, Hinweis auf ärztliche Begleitung."
+}
